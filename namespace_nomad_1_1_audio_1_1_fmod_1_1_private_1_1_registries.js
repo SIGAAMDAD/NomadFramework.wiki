@@ -1,0 +1,4 @@
+var namespace_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_registries =
+[
+    [ "FMODCVarRegistry", "class_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_registries_1_1_f_m_o_d_c_var_registry.html", "class_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_registries_1_1_f_m_o_d_c_var_registry" ]
+];

@@ -1,0 +1,4 @@
+var _steam_achievement_info_8cs =
+[
+    [ "Nomad.OnlineServices.Steam.Private.ValueObjects.SteamAchievementInfo.AchievementProgress", "struct_nomad_1_1_online_services_1_1_steam_1_1_private_1_1_value_objects_1_1_steam_achievement_info_1_1_achievement_progress.html", "struct_nomad_1_1_online_services_1_1_steam_1_1_private_1_1_value_objects_1_1_steam_achievement_info_1_1_achievement_progress" ]
+];
