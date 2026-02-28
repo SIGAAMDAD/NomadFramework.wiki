@@ -1,0 +1,26 @@
+var interfaceNomad_1_1Core_1_1CVars_1_1ICVar =
+[
+    [ "GetBooleanValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#aa289d3d5076e062a6842daca8d4d391e", null ],
+    [ "GetDecimalValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a2994bc05e887a08574f7a8d69b8f428b", null ],
+    [ "GetIntegerValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a55c52596fa358ed0428ec8e153e6cc0e", null ],
+    [ "GetStringValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a47ee5212a9a130efb0a4d08e7a735b37", null ],
+    [ "GetUIntegerValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#abf1d8282beb5e1b7c3e2ec053e8be764", null ],
+    [ "Reset", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a5cfb4430532defba79352cb191f46a0e", null ],
+    [ "SetBooleanValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a35f220992cfd80a8968737449eb10d45", null ],
+    [ "SetDecimalValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#aaed585a59f37ec61694fa8c46d4aa734", null ],
+    [ "SetFromString", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#ae494da1a23ac079b213773758053cb35", null ],
+    [ "SetIntegerValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a008fd36142fb53dc4f75f597bf17d83e", null ],
+    [ "SetStringValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a6c35623e7c8d09f1ce837e296c4431c4", null ],
+    [ "SetUIntegerValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#ab94abbac5bbceeb3ff5283b3297e677d", null ],
+    [ "DefaultValue", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a89ad4e2bbf31098a69dd14e6b8ebc61d", null ],
+    [ "Description", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a2d55f03ea6036346efdc0332f604410b", null ],
+    [ "Flags", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a780c985b4a4205b792de68f5bd49e275", null ],
+    [ "IsHidden", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a05bf6652a59aea4d8b0016795c48a6ae", null ],
+    [ "IsReadOnly", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#ab015f5efe3293ab8388a56ddd465519c", null ],
+    [ "IsSaved", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a76ea4ba1709298a92e59e3d0bf1cbc22", null ],
+    [ "IsUserCreated", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#acf27d1c113133b706a94f21ef2fa0edb", null ],
+    [ "Name", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a5d227f0b89f6784b42cdb7c5a6e3e65d", null ],
+    [ "Type", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#a5d2c3f30126d9f60e8b73719ffc99d71", null ],
+    [ "Value", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#af3973eae4646b16de46c954e73e6377a", null ],
+    [ "ValueChanged", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html#af966da39d25e269442130b219b33f23d", null ]
+];

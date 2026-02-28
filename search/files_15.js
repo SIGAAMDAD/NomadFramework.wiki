@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['ziparchivestream_2ecs_0',['ZipArchiveStream.cs',['../_zip_archive_stream_8cs.html',1,'']]]
+  ['ziparchivestream_2ecs_0',['ZipArchiveStream.cs',['../ZipArchiveStream_8cs.html',1,'']]]
 ];

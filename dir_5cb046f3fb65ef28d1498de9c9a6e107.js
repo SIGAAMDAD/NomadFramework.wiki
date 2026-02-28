@@ -1,11 +1,11 @@
 var dir_5cb046f3fb65ef28d1498de9c9a6e107 =
 [
-    [ "AudioResult.cs", "_audio_result_8cs.html", "_audio_result_8cs" ],
-    [ "AudioType.cs", "_audio_type_8cs.html", "_audio_type_8cs" ],
-    [ "BankHandle.cs", "_bank_handle_8cs.html", "_bank_handle_8cs" ],
-    [ "ChannelGroupHandle.cs", "_channel_group_handle_8cs.html", "_channel_group_handle_8cs" ],
-    [ "ChannelHandle.cs", "_channel_handle_8cs.html", "_channel_handle_8cs" ],
-    [ "ChannelStatus.cs", "_channel_status_8cs.html", "_channel_status_8cs" ],
-    [ "EventHandle.cs", "_event_handle_8cs.html", "_event_handle_8cs" ],
-    [ "SoundCategoryCreateInfo.cs", "_sound_category_create_info_8cs.html", null ]
+    [ "AudioResult.cs", "AudioResult_8cs.html", "AudioResult_8cs" ],
+    [ "AudioType.cs", "AudioType_8cs.html", "AudioType_8cs" ],
+    [ "BankHandle.cs", "BankHandle_8cs.html", "BankHandle_8cs" ],
+    [ "ChannelGroupHandle.cs", "ChannelGroupHandle_8cs.html", "ChannelGroupHandle_8cs" ],
+    [ "ChannelHandle.cs", "ChannelHandle_8cs.html", "ChannelHandle_8cs" ],
+    [ "ChannelStatus.cs", "ChannelStatus_8cs.html", "ChannelStatus_8cs" ],
+    [ "EventHandle.cs", "EventHandle_8cs.html", "EventHandle_8cs" ],
+    [ "SoundCategoryCreateInfo.cs", "SoundCategoryCreateInfo_8cs.html", null ]
 ];

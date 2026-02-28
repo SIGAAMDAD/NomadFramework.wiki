@@ -1,17 +1,17 @@
 var dir_15c704741f1cd9b98c1b15d776792608 =
 [
-    [ "BooleanSerializer.cs", "_boolean_serializer_8cs.html", null ],
-    [ "ByteSerializer.cs", "_byte_serializer_8cs.html", null ],
-    [ "DoubleSerializer.cs", "_double_serializer_8cs.html", null ],
-    [ "FieldSerializerRegistry.cs", "_field_serializer_registry_8cs.html", null ],
-    [ "FloatSerializer.cs", "_float_serializer_8cs.html", null ],
-    [ "IFieldSerializer.cs", "_i_field_serializer_8cs.html", null ],
-    [ "IntSerializer.cs", "_int_serializer_8cs.html", null ],
-    [ "LongSerializer.cs", "_long_serializer_8cs.html", null ],
-    [ "SByteSerializer.cs", "_s_byte_serializer_8cs.html", null ],
-    [ "ShortSerializer.cs", "_short_serializer_8cs.html", null ],
-    [ "StringSerializer.cs", "_string_serializer_8cs.html", null ],
-    [ "UIntSerializer.cs", "_u_int_serializer_8cs.html", null ],
-    [ "ULongSerializer.cs", "_u_long_serializer_8cs.html", null ],
-    [ "UShortSerializer.cs", "_u_short_serializer_8cs.html", null ]
+    [ "BooleanSerializer.cs", "BooleanSerializer_8cs.html", null ],
+    [ "ByteSerializer.cs", "ByteSerializer_8cs.html", null ],
+    [ "DoubleSerializer.cs", "DoubleSerializer_8cs.html", null ],
+    [ "FieldSerializerRegistry.cs", "FieldSerializerRegistry_8cs.html", null ],
+    [ "FloatSerializer.cs", "FloatSerializer_8cs.html", null ],
+    [ "IFieldSerializer.cs", "IFieldSerializer_8cs.html", null ],
+    [ "IntSerializer.cs", "IntSerializer_8cs.html", null ],
+    [ "LongSerializer.cs", "LongSerializer_8cs.html", null ],
+    [ "SByteSerializer.cs", "SByteSerializer_8cs.html", null ],
+    [ "ShortSerializer.cs", "ShortSerializer_8cs.html", null ],
+    [ "StringSerializer.cs", "StringSerializer_8cs.html", null ],
+    [ "UIntSerializer.cs", "UIntSerializer_8cs.html", null ],
+    [ "ULongSerializer.cs", "ULongSerializer_8cs.html", null ],
+    [ "UShortSerializer.cs", "UShortSerializer_8cs.html", null ]
 ];

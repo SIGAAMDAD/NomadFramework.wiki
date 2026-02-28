@@ -1,15 +1,15 @@
 var dir_a1ed50b4aa855e9be2fbbacd0b0ce9c6 =
 [
-    [ "IAchievementService.cs", "_i_achievement_service_8cs.html", "_i_achievement_service_8cs" ],
-    [ "ICloudStorageService.cs", "_i_cloud_storage_service_8cs.html", "_i_cloud_storage_service_8cs" ],
-    [ "ILobbyService.cs", "_i_lobby_service_8cs.html", "_i_lobby_service_8cs" ],
-    [ "IMatchMakingService.cs", "_i_match_making_service_8cs.html", "_i_match_making_service_8cs" ],
-    [ "IOnlinePlatformService.cs", "_i_online_platform_service_8cs.html", "_i_online_platform_service_8cs" ],
-    [ "IStatsService.cs", "_i_stats_service_8cs.html", "_i_stats_service_8cs" ],
-    [ "LobbyInfo.cs", "_lobby_info_8cs.html", "_lobby_info_8cs" ],
-    [ "LobbyVisibility.cs", "_lobby_visibility_8cs.html", "_lobby_visibility_8cs" ],
-    [ "MatchMakingInfo.cs", "_match_making_info_8cs.html", "_match_making_info_8cs" ],
-    [ "OnlinePlatform.cs", "_online_platform_8cs.html", "_online_platform_8cs" ],
-    [ "PlayerId.cs", "_player_id_8cs.html", "_player_id_8cs" ],
-    [ "ServerRange.cs", "_server_range_8cs.html", "_server_range_8cs" ]
+    [ "IAchievementService.cs", "IAchievementService_8cs.html", "IAchievementService_8cs" ],
+    [ "ICloudStorageService.cs", "ICloudStorageService_8cs.html", "ICloudStorageService_8cs" ],
+    [ "ILobbyService.cs", "ILobbyService_8cs.html", "ILobbyService_8cs" ],
+    [ "IMatchMakingService.cs", "IMatchMakingService_8cs.html", "IMatchMakingService_8cs" ],
+    [ "IOnlinePlatformService.cs", "IOnlinePlatformService_8cs.html", "IOnlinePlatformService_8cs" ],
+    [ "IStatsService.cs", "IStatsService_8cs.html", "IStatsService_8cs" ],
+    [ "LobbyInfo.cs", "LobbyInfo_8cs.html", "LobbyInfo_8cs" ],
+    [ "LobbyVisibility.cs", "LobbyVisibility_8cs.html", "LobbyVisibility_8cs" ],
+    [ "MatchMakingInfo.cs", "MatchMakingInfo_8cs.html", "MatchMakingInfo_8cs" ],
+    [ "OnlinePlatform.cs", "OnlinePlatform_8cs.html", "OnlinePlatform_8cs" ],
+    [ "PlayerId.cs", "PlayerId_8cs.html", "PlayerId_8cs" ],
+    [ "ServerRange.cs", "ServerRange_8cs.html", "ServerRange_8cs" ]
 ];

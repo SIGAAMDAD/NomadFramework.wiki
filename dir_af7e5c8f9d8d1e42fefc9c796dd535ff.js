@@ -6,6 +6,6 @@ var dir_af7e5c8f9d8d1e42fefc9c796dd535ff =
     [ "Repositories", "dir_741920d550875a0959c6db4104320d05.html", "dir_741920d550875a0959c6db4104320d05" ],
     [ "Services", "dir_a3287dd9b77daa98cebc972c73c51fb7.html", "dir_a3287dd9b77daa98cebc972c73c51fb7" ],
     [ "ValueObjects", "dir_3786ca131945300ecdaa06c66ae211e6.html", "dir_3786ca131945300ecdaa06c66ae211e6" ],
-    [ "FMODException.cs", "_f_m_o_d_exception_8cs.html", "_f_m_o_d_exception_8cs" ],
-    [ "FMODValidator.cs", "_f_m_o_d_validator_8cs.html", "_f_m_o_d_validator_8cs" ]
+    [ "FMODException.cs", "FMODException_8cs.html", "FMODException_8cs" ],
+    [ "FMODValidator.cs", "FMODValidator_8cs.html", "FMODValidator_8cs" ]
 ];

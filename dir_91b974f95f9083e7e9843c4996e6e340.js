@@ -1,7 +1,7 @@
 var dir_91b974f95f9083e7e9843c4996e6e340 =
 [
-    [ "ISaveReaderService.cs", "_i_save_reader_service_8cs.html", "_i_save_reader_service_8cs" ],
-    [ "ISaveSectionReader.cs", "_i_save_section_reader_8cs.html", "_i_save_section_reader_8cs" ],
-    [ "ISaveSectionWriter.cs", "_i_save_section_writer_8cs.html", "_i_save_section_writer_8cs" ],
-    [ "ISaveWriterService.cs", "_i_save_writer_service_8cs.html", "_i_save_writer_service_8cs" ]
+    [ "ISaveReaderService.cs", "ISaveReaderService_8cs.html", "ISaveReaderService_8cs" ],
+    [ "ISaveSectionReader.cs", "ISaveSectionReader_8cs.html", "ISaveSectionReader_8cs" ],
+    [ "ISaveSectionWriter.cs", "ISaveSectionWriter_8cs.html", "ISaveSectionWriter_8cs" ],
+    [ "ISaveWriterService.cs", "ISaveWriterService_8cs.html", "ISaveWriterService_8cs" ]
 ];

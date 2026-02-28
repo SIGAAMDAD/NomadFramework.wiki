@@ -1,6 +1,6 @@
 var dir_bf0983198989e51c419325e6d4b30fce =
 [
-    [ "GameVersion.cs", "_game_version_8cs.html", "_game_version_8cs" ],
-    [ "SaveFileMetadata.cs", "_save_file_metadata_8cs.html", "_save_file_metadata_8cs" ],
-    [ "SaveFileVersion.cs", "_save_file_version_8cs.html", "_save_file_version_8cs" ]
+    [ "GameVersion.cs", "GameVersion_8cs.html", "GameVersion_8cs" ],
+    [ "SaveFileMetadata.cs", "SaveFileMetadata_8cs.html", "SaveFileMetadata_8cs" ],
+    [ "SaveFileVersion.cs", "SaveFileVersion_8cs.html", "SaveFileVersion_8cs" ]
 ];

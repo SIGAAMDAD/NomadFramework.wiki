@@ -10,8 +10,7 @@ var indexSectionsWithContent =
   7: "_abcdefghijklmnopqrstuvwxyz",
   8: "abcdefhiklmnoprstuvwz",
   9: "o",
-  10: "en",
-  11: "adegprstuv"
+  10: "en"
 };
 
 var indexSectionNames =
@@ -26,8 +25,7 @@ var indexSectionNames =
   7: "enumvalues",
   8: "properties",
   9: "events",
-  10: "groups",
-  11: "pages"
+  10: "groups"
 };
 
 var indexSectionLabels =
@@ -42,7 +40,6 @@ var indexSectionLabels =
   7: "Enumerator",
   8: "Properties",
   9: "Events",
-  10: "Modules",
-  11: "Pages"
+  10: "Modules"
 };
 

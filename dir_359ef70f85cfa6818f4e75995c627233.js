@@ -1,12 +1,12 @@
 var dir_359ef70f85cfa6818f4e75995c627233 =
 [
-    [ "AsyncEventCallback.cs", "_async_event_callback_8cs.html", "_async_event_callback_8cs" ],
-    [ "EmptyEventArgs.cs", "_empty_event_args_8cs.html", "_empty_event_args_8cs" ],
-    [ "EventCallback.cs", "_event_callback_8cs.html", "_event_callback_8cs" ],
-    [ "EventFlags.cs", "_event_flags_8cs.html", "_event_flags_8cs" ],
-    [ "GameEventArgs.cs", "_game_event_args_8cs.html", "_game_event_args_8cs" ],
-    [ "IGameEvent.cs", "_i_game_event_8cs.html", "_i_game_event_8cs" ],
-    [ "IGameEventRegistryService.cs", "_i_game_event_registry_service_8cs.html", "_i_game_event_registry_service_8cs" ],
-    [ "ISubscriptionGroup.cs", "_i_subscription_group_8cs.html", "_i_subscription_group_8cs" ],
-    [ "ISubscriptionHandle.cs", "_i_subscription_handle_8cs.html", "_i_subscription_handle_8cs" ]
+    [ "AsyncEventCallback.cs", "AsyncEventCallback_8cs.html", "AsyncEventCallback_8cs" ],
+    [ "EmptyEventArgs.cs", "EmptyEventArgs_8cs.html", "EmptyEventArgs_8cs" ],
+    [ "EventCallback.cs", "EventCallback_8cs.html", "EventCallback_8cs" ],
+    [ "EventFlags.cs", "EventFlags_8cs.html", "EventFlags_8cs" ],
+    [ "GameEventArgs.cs", "GameEventArgs_8cs.html", "GameEventArgs_8cs" ],
+    [ "IGameEvent.cs", "IGameEvent_8cs.html", "IGameEvent_8cs" ],
+    [ "IGameEventRegistryService.cs", "IGameEventRegistryService_8cs.html", "IGameEventRegistryService_8cs" ],
+    [ "ISubscriptionGroup.cs", "ISubscriptionGroup_8cs.html", "ISubscriptionGroup_8cs" ],
+    [ "ISubscriptionHandle.cs", "ISubscriptionHandle_8cs.html", "ISubscriptionHandle_8cs" ]
 ];

@@ -1,0 +1,4 @@
+var FMODChannelStealManager_8cs =
+[
+    [ "Nomad.Audio.Fmod.Private.Repositories.FMODChannelStealTracker.StolenChannelData", "structNomad_1_1Audio_1_1Fmod_1_1Private_1_1Repositories_1_1FMODChannelStealTracker_1_1StolenChannelData.html", "structNomad_1_1Audio_1_1Fmod_1_1Private_1_1Repositories_1_1FMODChannelStealTracker_1_1StolenChannelData" ]
+];

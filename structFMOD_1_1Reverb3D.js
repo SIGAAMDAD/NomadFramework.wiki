@@ -1,0 +1,25 @@
+var structFMOD_1_1Reverb3D =
+[
+    [ "Reverb3D", "structFMOD_1_1Reverb3D.html#a5fd480116d1ffaa01cf0775d4d9cae7e", null ],
+    [ "clearHandle", "structFMOD_1_1Reverb3D.html#a8d7d113be2cbaec88701777b6ac948b8", null ],
+    [ "FMOD5_Reverb3D_Get3DAttributes", "structFMOD_1_1Reverb3D.html#a75a4dbec0f12a1a925d312bc2d809ee5", null ],
+    [ "FMOD5_Reverb3D_GetActive", "structFMOD_1_1Reverb3D.html#aab5fde07e4212c15ed1027535fd6d0b3", null ],
+    [ "FMOD5_Reverb3D_GetProperties", "structFMOD_1_1Reverb3D.html#a5c70e059f643af684a639d9761b6f805", null ],
+    [ "FMOD5_Reverb3D_GetUserData", "structFMOD_1_1Reverb3D.html#ad1b4d1a628771c2fdaa1e515bdca3a2c", null ],
+    [ "FMOD5_Reverb3D_Release", "structFMOD_1_1Reverb3D.html#aacafc81479cb8c566a714ea19d33b78a", null ],
+    [ "FMOD5_Reverb3D_Set3DAttributes", "structFMOD_1_1Reverb3D.html#af3fe13d820918588e36703b325396f87", null ],
+    [ "FMOD5_Reverb3D_SetActive", "structFMOD_1_1Reverb3D.html#ab5e6add626816c27d567c03230bf129e", null ],
+    [ "FMOD5_Reverb3D_SetProperties", "structFMOD_1_1Reverb3D.html#a4a13fd2d563dbf24eb2716973d0a5e75", null ],
+    [ "FMOD5_Reverb3D_SetUserData", "structFMOD_1_1Reverb3D.html#af45bebb29dae4a8ac3884f0bbbdfb074", null ],
+    [ "get3DAttributes", "structFMOD_1_1Reverb3D.html#a6d8250616062ae21af248c92eece725b", null ],
+    [ "getActive", "structFMOD_1_1Reverb3D.html#a3a0591025bc4ba9c5be4eee2e1cdbd62", null ],
+    [ "getProperties", "structFMOD_1_1Reverb3D.html#a9ed77465cb5c92a1f06ad874eccf85db", null ],
+    [ "getUserData", "structFMOD_1_1Reverb3D.html#a0193d3e1ffd3f9a38afaf122a7b7b095", null ],
+    [ "hasHandle", "structFMOD_1_1Reverb3D.html#aca2036d048bcb04265cf3a422595da74", null ],
+    [ "release", "structFMOD_1_1Reverb3D.html#a7f8fc7adb28c09c2d36cfc725c9f3110", null ],
+    [ "set3DAttributes", "structFMOD_1_1Reverb3D.html#adaf18959a4a422eaa5fb73bd9b0a895e", null ],
+    [ "setActive", "structFMOD_1_1Reverb3D.html#a4d528c30020c3426e65dac1f5427e878", null ],
+    [ "setProperties", "structFMOD_1_1Reverb3D.html#af16e44ba6013b50085dcf63a6a879d60", null ],
+    [ "setUserData", "structFMOD_1_1Reverb3D.html#a3300368e83bffa3e4b753f520e335952", null ],
+    [ "handle", "structFMOD_1_1Reverb3D.html#ac91ce2464898c358b9e0ee28f00ee31f", null ]
+];

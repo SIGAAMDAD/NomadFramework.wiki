@@ -1,4 +1,4 @@
 var topics =
 [
-    [ "Nomad.Events", "group___nomad_events.html", null ]
+    [ "Nomad.Events", "group__NomadEvents.html", null ]
 ];

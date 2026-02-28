@@ -1,0 +1,25 @@
+var structFMOD_1_1DSPConnection =
+[
+    [ "DSPConnection", "structFMOD_1_1DSPConnection.html#a71221a132649103f01420874b31ac35a", null ],
+    [ "clearHandle", "structFMOD_1_1DSPConnection.html#ae83c245124c2b570941678e122be089b", null ],
+    [ "FMOD5_DSPConnection_GetInput", "structFMOD_1_1DSPConnection.html#aefd5914c3d01f8cf150b69a20eb38634", null ],
+    [ "FMOD5_DSPConnection_GetMix", "structFMOD_1_1DSPConnection.html#a2da924687f55917ed1a549dab6559c14", null ],
+    [ "FMOD5_DSPConnection_GetMixMatrix", "structFMOD_1_1DSPConnection.html#afd90d2f198b55bd939f4b10097ab0e49", null ],
+    [ "FMOD5_DSPConnection_GetOutput", "structFMOD_1_1DSPConnection.html#aba91b30a5767980beb2d00e1c5a5d9d4", null ],
+    [ "FMOD5_DSPConnection_GetType", "structFMOD_1_1DSPConnection.html#a9a14e7dacb45fc85bcb75b11d164f434", null ],
+    [ "FMOD5_DSPConnection_GetUserData", "structFMOD_1_1DSPConnection.html#afda07e9a888d1bf093410c3e13c18496", null ],
+    [ "FMOD5_DSPConnection_SetMix", "structFMOD_1_1DSPConnection.html#ac0d176464af3a69d0ca4ca046512025d", null ],
+    [ "FMOD5_DSPConnection_SetMixMatrix", "structFMOD_1_1DSPConnection.html#aa0b33bf6800375851fd134f19763990b", null ],
+    [ "FMOD5_DSPConnection_SetUserData", "structFMOD_1_1DSPConnection.html#a074738098e76d98b20c27b418b9d0915", null ],
+    [ "getInput", "structFMOD_1_1DSPConnection.html#a8c5c863bba5e01ca67f5269b2d97c3a9", null ],
+    [ "getMix", "structFMOD_1_1DSPConnection.html#a4eca6c02444348f52dde8838376a2ee3", null ],
+    [ "getMixMatrix", "structFMOD_1_1DSPConnection.html#a64bb02f2c91d312447dc36c4b8361f66", null ],
+    [ "getOutput", "structFMOD_1_1DSPConnection.html#ae9ffe554de56860006e2f8e16f101de9", null ],
+    [ "getType", "structFMOD_1_1DSPConnection.html#ae144df4faa02c93a08ac36f34e569581", null ],
+    [ "getUserData", "structFMOD_1_1DSPConnection.html#a0ba899f70bf4b962cf3f5fb0d63c6dac", null ],
+    [ "hasHandle", "structFMOD_1_1DSPConnection.html#abba647fac6736a6df985518548af4537", null ],
+    [ "setMix", "structFMOD_1_1DSPConnection.html#af469a51fa09fad3cf0e76c4cbca74445", null ],
+    [ "setMixMatrix", "structFMOD_1_1DSPConnection.html#a3ddcd64f658b2a6881078343640a725d", null ],
+    [ "setUserData", "structFMOD_1_1DSPConnection.html#a84925b868070185a7f996fb8950c38f9", null ],
+    [ "handle", "structFMOD_1_1DSPConnection.html#a3a6ae7d68ed9cb889e3b93573a04ba14", null ]
+];

@@ -1,15 +1,15 @@
 var dir_25a3b79934456ce6504a8f85b313f01b =
 [
-    [ "AllocationStrategy.cs", "_allocation_strategy_8cs.html", "_allocation_strategy_8cs" ],
-    [ "FileReadConfig.cs", "_file_read_config_8cs.html", "_file_read_config_8cs" ],
-    [ "FileWriteConfig.cs", "_file_write_config_8cs.html", "_file_write_config_8cs" ],
-    [ "MemoryFileReadConfig.cs", "_memory_file_read_config_8cs.html", "_memory_file_read_config_8cs" ],
-    [ "MemoryFileWriteConfig.cs", "_memory_file_write_config_8cs.html", "_memory_file_write_config_8cs" ],
-    [ "MemoryReadConfig.cs", "_memory_read_config_8cs.html", "_memory_read_config_8cs" ],
-    [ "MemoryStreamConfig.cs", "_memory_stream_config_8cs.html", "_memory_stream_config_8cs" ],
-    [ "MemoryWriteConfig.cs", "_memory_write_config_8cs.html", "_memory_write_config_8cs" ],
-    [ "ReadConfig.cs", "_read_config_8cs.html", "_read_config_8cs" ],
-    [ "StreamConfig.cs", "_stream_config_8cs.html", "_stream_config_8cs" ],
-    [ "StreamFormat.cs", "_stream_format_8cs.html", "_stream_format_8cs" ],
-    [ "WriteConfig.cs", "_write_config_8cs.html", "_write_config_8cs" ]
+    [ "AllocationStrategy.cs", "AllocationStrategy_8cs.html", "AllocationStrategy_8cs" ],
+    [ "FileReadConfig.cs", "FileReadConfig_8cs.html", "FileReadConfig_8cs" ],
+    [ "FileWriteConfig.cs", "FileWriteConfig_8cs.html", "FileWriteConfig_8cs" ],
+    [ "MemoryFileReadConfig.cs", "MemoryFileReadConfig_8cs.html", "MemoryFileReadConfig_8cs" ],
+    [ "MemoryFileWriteConfig.cs", "MemoryFileWriteConfig_8cs.html", "MemoryFileWriteConfig_8cs" ],
+    [ "MemoryReadConfig.cs", "MemoryReadConfig_8cs.html", "MemoryReadConfig_8cs" ],
+    [ "MemoryStreamConfig.cs", "MemoryStreamConfig_8cs.html", "MemoryStreamConfig_8cs" ],
+    [ "MemoryWriteConfig.cs", "MemoryWriteConfig_8cs.html", "MemoryWriteConfig_8cs" ],
+    [ "ReadConfig.cs", "ReadConfig_8cs.html", "ReadConfig_8cs" ],
+    [ "StreamConfig.cs", "StreamConfig_8cs.html", "StreamConfig_8cs" ],
+    [ "StreamFormat.cs", "StreamFormat_8cs.html", "StreamFormat_8cs" ],
+    [ "WriteConfig.cs", "WriteConfig_8cs.html", "WriteConfig_8cs" ]
 ];

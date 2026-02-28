@@ -19,6 +19,6 @@ var dir_8e5005c7b94b28bda9f88a2b2ab80d1a =
     [ "ResourceCache", "dir_d7c3de135c9540fe02ee2509b5af301c.html", "dir_d7c3de135c9540fe02ee2509b5af301c" ],
     [ "ServiceRegistry", "dir_43f319c7060e64dccc3002da2f61d591.html", "dir_43f319c7060e64dccc3002da2f61d591" ],
     [ "Util", "dir_bf8bd1618ff76fa6232b92e79b0718e3.html", "dir_bf8bd1618ff76fa6232b92e79b0718e3" ],
-    [ "Constants.cs", "_nomad_8_core_2_constants_8cs.html", "_nomad_8_core_2_constants_8cs" ],
-    [ "NomadFrameworkBootstrapper.cs", "_nomad_framework_bootstrapper_8cs.html", "_nomad_framework_bootstrapper_8cs" ]
+    [ "Constants.cs", "Nomad_8Core_2Constants_8cs.html", "Nomad_8Core_2Constants_8cs" ],
+    [ "NomadFrameworkBootstrapper.cs", "NomadFrameworkBootstrapper_8cs.html", "NomadFrameworkBootstrapper_8cs" ]
 ];

@@ -1,4 +1,4 @@
 var fmod__errors_8cs =
 [
-    [ "FMOD.Error", "class_f_m_o_d_1_1_error.html", "class_f_m_o_d_1_1_error" ]
+    [ "FMOD.Error", "classFMOD_1_1Error.html", "classFMOD_1_1Error" ]
 ];

@@ -1,395 +1,416 @@
 var hierarchy =
 [
     [ "Attribute", null, [
-      [ "Nomad.Core.Util.Attributes.NomadModule", "class_nomad_1_1_core_1_1_util_1_1_attributes_1_1_nomad_module.html", null ]
+      [ "Nomad.Core.Util.Attributes.NomadModule", "classNomad_1_1Core_1_1Util_1_1Attributes_1_1NomadModule.html", null ]
     ] ],
+    [ "Nomad.ResourceCache.BaseCache< IAudioResource, string >", "classNomad_1_1ResourceCache_1_1BaseCache.html", null ],
+    [ "Nomad.Core.Memory.BasicObjectPool< FMODChannel >", "classNomad_1_1Core_1_1Memory_1_1BasicObjectPool.html", null ],
+    [ "Nomad.Core.Memory.BasicObjectPool< StringBuilder >", "classNomad_1_1Core_1_1Memory_1_1BasicObjectPool.html", null ],
     [ "Exception", null, [
-      [ "Nomad.Core.Exceptions.NomadError", "class_nomad_1_1_core_1_1_exceptions_1_1_nomad_error.html", [
-        [ "Nomad.Audio.Fmod.FMODException", "class_nomad_1_1_audio_1_1_fmod_1_1_f_m_o_d_exception.html", null ],
-        [ "Nomad.CVars.Exceptions.CVarTypeMismatchException", "class_nomad_1_1_c_vars_1_1_exceptions_1_1_c_var_type_mismatch_exception.html", null ],
-        [ "Nomad.Core.Exceptions.CVarMissing", "class_nomad_1_1_core_1_1_exceptions_1_1_c_var_missing.html", null ],
-        [ "Nomad.Core.Exceptions.InvalidEventRegistrationException", "class_nomad_1_1_core_1_1_exceptions_1_1_invalid_event_registration_exception.html", null ],
-        [ "Nomad.Core.Exceptions.ResourceTypeMismatchException", "class_nomad_1_1_core_1_1_exceptions_1_1_resource_type_mismatch_exception.html", null ],
-        [ "Nomad.Core.Exceptions.StringNotInternedException", "class_nomad_1_1_core_1_1_exceptions_1_1_string_not_interned_exception.html", null ],
-        [ "Nomad.Core.Exceptions.SubsystemNotInitializedException", "class_nomad_1_1_core_1_1_exceptions_1_1_subsystem_not_initialized_exception.html", null ],
-        [ "Nomad.Save.Exceptions.DuplicateFieldException", "class_nomad_1_1_save_1_1_exceptions_1_1_duplicate_field_exception.html", null ],
-        [ "Nomad.Save.Exceptions.FailedFieldLoadException", "class_nomad_1_1_save_1_1_exceptions_1_1_failed_field_load_exception.html", null ],
-        [ "Nomad.Save.Exceptions.FailedSectionLoadException", "class_nomad_1_1_save_1_1_exceptions_1_1_failed_section_load_exception.html", null ],
-        [ "Nomad.Save.Exceptions.InvalidFieldTypeException", "class_nomad_1_1_save_1_1_exceptions_1_1_invalid_field_type_exception.html", null ],
-        [ "Nomad.Save.Exceptions.SaveFileCorruptException", "class_nomad_1_1_save_1_1_exceptions_1_1_save_file_corrupt_exception.html", [
-          [ "Nomad.Save.Exceptions.FieldCorruptException", "class_nomad_1_1_save_1_1_exceptions_1_1_field_corrupt_exception.html", null ],
-          [ "Nomad.Save.Exceptions.SectionCorruptException", "class_nomad_1_1_save_1_1_exceptions_1_1_section_corrupt_exception.html", null ]
+      [ "Nomad.Core.Exceptions.NomadError", "classNomad_1_1Core_1_1Exceptions_1_1NomadError.html", [
+        [ "Nomad.Audio.Fmod.FMODException", "classNomad_1_1Audio_1_1Fmod_1_1FMODException.html", null ],
+        [ "Nomad.CVars.Exceptions.CVarTypeMismatchException", "classNomad_1_1CVars_1_1Exceptions_1_1CVarTypeMismatchException.html", null ],
+        [ "Nomad.Core.Exceptions.CVarMissing", "classNomad_1_1Core_1_1Exceptions_1_1CVarMissing.html", null ],
+        [ "Nomad.Core.Exceptions.InvalidEventRegistrationException", "classNomad_1_1Core_1_1Exceptions_1_1InvalidEventRegistrationException.html", null ],
+        [ "Nomad.Core.Exceptions.ResourceTypeMismatchException", "classNomad_1_1Core_1_1Exceptions_1_1ResourceTypeMismatchException.html", null ],
+        [ "Nomad.Core.Exceptions.StringNotInternedException", "classNomad_1_1Core_1_1Exceptions_1_1StringNotInternedException.html", null ],
+        [ "Nomad.Core.Exceptions.SubsystemNotInitializedException", "classNomad_1_1Core_1_1Exceptions_1_1SubsystemNotInitializedException.html", null ],
+        [ "Nomad.Save.Exceptions.DuplicateFieldException", "classNomad_1_1Save_1_1Exceptions_1_1DuplicateFieldException.html", null ],
+        [ "Nomad.Save.Exceptions.FailedFieldLoadException", "classNomad_1_1Save_1_1Exceptions_1_1FailedFieldLoadException.html", null ],
+        [ "Nomad.Save.Exceptions.FailedSectionLoadException", "classNomad_1_1Save_1_1Exceptions_1_1FailedSectionLoadException.html", null ],
+        [ "Nomad.Save.Exceptions.InvalidFieldTypeException", "classNomad_1_1Save_1_1Exceptions_1_1InvalidFieldTypeException.html", null ],
+        [ "Nomad.Save.Exceptions.SaveFileCorruptException", "classNomad_1_1Save_1_1Exceptions_1_1SaveFileCorruptException.html", [
+          [ "Nomad.Save.Exceptions.FieldCorruptException", "classNomad_1_1Save_1_1Exceptions_1_1FieldCorruptException.html", null ],
+          [ "Nomad.Save.Exceptions.SectionCorruptException", "classNomad_1_1Save_1_1Exceptions_1_1SectionCorruptException.html", null ]
         ] ],
-        [ "Nomad.Save.Exceptions.SaveLoadException", "class_nomad_1_1_save_1_1_exceptions_1_1_save_load_exception.html", null ]
+        [ "Nomad.Save.Exceptions.SaveLoadException", "classNomad_1_1Save_1_1Exceptions_1_1SaveLoadException.html", null ]
       ] ],
-      [ "Nomad.Save.Exceptions.DuplicateSectionException", "class_nomad_1_1_save_1_1_exceptions_1_1_duplicate_section_exception.html", null ]
+      [ "Nomad.Save.Exceptions.DuplicateSectionException", "classNomad_1_1Save_1_1Exceptions_1_1DuplicateSectionException.html", null ]
     ] ],
-    [ "FMOD.ADVANCEDSETTINGS", "struct_f_m_o_d_1_1_a_d_v_a_n_c_e_d_s_e_t_t_i_n_g_s.html", null ],
-    [ "FMOD.ASYNCREADINFO", "struct_f_m_o_d_1_1_a_s_y_n_c_r_e_a_d_i_n_f_o.html", null ],
-    [ "FMOD.ATTRIBUTES_3D", "struct_f_m_o_d_1_1_a_t_t_r_i_b_u_t_e_s__3_d.html", null ],
-    [ "FMOD.CHANNELCONTROL_DSP_INDEX", "struct_f_m_o_d_1_1_c_h_a_n_n_e_l_c_o_n_t_r_o_l___d_s_p___i_n_d_e_x.html", null ],
-    [ "FMOD.COMPLEX", "struct_f_m_o_d_1_1_c_o_m_p_l_e_x.html", null ],
-    [ "FMOD.CONSTANTS", "class_f_m_o_d_1_1_c_o_n_s_t_a_n_t_s.html", null ],
-    [ "FMOD.CPU_USAGE", "struct_f_m_o_d_1_1_c_p_u___u_s_a_g_e.html", null ],
-    [ "FMOD.CREATESOUNDEXINFO", "struct_f_m_o_d_1_1_c_r_e_a_t_e_s_o_u_n_d_e_x_i_n_f_o.html", null ],
-    [ "FMOD.Debug", "struct_f_m_o_d_1_1_debug.html", null ],
-    [ "FMOD.DSP", "struct_f_m_o_d_1_1_d_s_p.html", null ],
-    [ "FMOD.DSP_BUFFER_ARRAY", "struct_f_m_o_d_1_1_d_s_p___b_u_f_f_e_r___a_r_r_a_y.html", null ],
-    [ "FMOD.DSP_DATA_PARAMETER_INFO", "struct_f_m_o_d_1_1_d_s_p___d_a_t_a___p_a_r_a_m_e_t_e_r___i_n_f_o.html", null ],
-    [ "FMOD.DSP_DESCRIPTION", "struct_f_m_o_d_1_1_d_s_p___d_e_s_c_r_i_p_t_i_o_n.html", null ],
-    [ "FMOD.DSP_LOUDNESS_METER_INFO_TYPE", "struct_f_m_o_d_1_1_d_s_p___l_o_u_d_n_e_s_s___m_e_t_e_r___i_n_f_o___t_y_p_e.html", null ],
-    [ "FMOD.DSP_LOUDNESS_METER_WEIGHTING_TYPE", "struct_f_m_o_d_1_1_d_s_p___l_o_u_d_n_e_s_s___m_e_t_e_r___w_e_i_g_h_t_i_n_g___t_y_p_e.html", null ],
-    [ "FMOD.DSP_METERING_INFO", "struct_f_m_o_d_1_1_d_s_p___m_e_t_e_r_i_n_g___i_n_f_o.html", null ],
-    [ "FMOD.DSP_METERING_INFO.LEVEL_ARRAY", "struct_f_m_o_d_1_1_d_s_p___m_e_t_e_r_i_n_g___i_n_f_o_1_1_l_e_v_e_l___a_r_r_a_y.html", null ],
-    [ "FMOD.DSP_PARAMETER_3DATTRIBUTES", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r__3_d_a_t_t_r_i_b_u_t_e_s.html", null ],
-    [ "FMOD.DSP_PARAMETER_3DATTRIBUTES_MULTI", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r__3_d_a_t_t_r_i_b_u_t_e_s___m_u_l_t_i.html", null ],
-    [ "FMOD.DSP_PARAMETER_ATTENUATION_RANGE", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___a_t_t_e_n_u_a_t_i_o_n___r_a_n_g_e.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC_BOOL", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c___b_o_o_l.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC_DATA", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c___d_a_t_a.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC_FLOAT", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c___f_l_o_a_t.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC_INT", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c___i_n_t.html", null ],
-    [ "FMOD.DSP_PARAMETER_DESC_UNION", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_e_s_c___u_n_i_o_n.html", null ],
-    [ "FMOD.DSP_PARAMETER_DYNAMIC_RESPONSE", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___d_y_n_a_m_i_c___r_e_s_p_o_n_s_e.html", null ],
-    [ "FMOD.DSP_PARAMETER_FFT", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___f_f_t.html", null ],
-    [ "FMOD.DSP_PARAMETER_FINITE_LENGTH", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___f_i_n_i_t_e___l_e_n_g_t_h.html", null ],
-    [ "FMOD.DSP_PARAMETER_FLOAT_MAPPING", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___f_l_o_a_t___m_a_p_p_i_n_g.html", null ],
-    [ "FMOD.DSP_PARAMETER_FLOAT_MAPPING_PIECEWISE_LINEAR", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___f_l_o_a_t___m_a_p_p_i_n_g___p_i_e_c_e_w_i_s_e___l_i_n_e_a_r.html", null ],
-    [ "FMOD.DSP_PARAMETER_OVERALLGAIN", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___o_v_e_r_a_l_l_g_a_i_n.html", null ],
-    [ "FMOD.DSP_PARAMETER_SIDECHAIN", "struct_f_m_o_d_1_1_d_s_p___p_a_r_a_m_e_t_e_r___s_i_d_e_c_h_a_i_n.html", null ],
-    [ "FMOD.DSP_STATE", "struct_f_m_o_d_1_1_d_s_p___s_t_a_t_e.html", null ],
-    [ "FMOD.DSP_STATE_DFT_FUNCTIONS", "struct_f_m_o_d_1_1_d_s_p___s_t_a_t_e___d_f_t___f_u_n_c_t_i_o_n_s.html", null ],
-    [ "FMOD.DSP_STATE_FUNCTIONS", "struct_f_m_o_d_1_1_d_s_p___s_t_a_t_e___f_u_n_c_t_i_o_n_s.html", null ],
-    [ "FMOD.DSP_STATE_PAN_FUNCTIONS", "struct_f_m_o_d_1_1_d_s_p___s_t_a_t_e___p_a_n___f_u_n_c_t_i_o_n_s.html", null ],
-    [ "FMOD.DSPConnection", "struct_f_m_o_d_1_1_d_s_p_connection.html", null ],
-    [ "FMOD.Error", "class_f_m_o_d_1_1_error.html", null ],
-    [ "FMOD.ERRORCALLBACK_INFO", "struct_f_m_o_d_1_1_e_r_r_o_r_c_a_l_l_b_a_c_k___i_n_f_o.html", null ],
-    [ "FMOD.Factory", "struct_f_m_o_d_1_1_factory.html", null ],
-    [ "FMOD.FMODNative", "class_f_m_o_d_1_1_f_m_o_d_native.html", null ],
-    [ "FMOD.Geometry", "struct_f_m_o_d_1_1_geometry.html", null ],
-    [ "FMOD.GUID", "struct_f_m_o_d_1_1_g_u_i_d.html", null ],
-    [ "FMOD.IChannelControl", "interface_f_m_o_d_1_1_i_channel_control.html", [
-      [ "FMOD.Channel", "struct_f_m_o_d_1_1_channel.html", null ],
-      [ "FMOD.ChannelGroup", "struct_f_m_o_d_1_1_channel_group.html", null ]
+    [ "FMOD.ADVANCEDSETTINGS", "structFMOD_1_1ADVANCEDSETTINGS.html", null ],
+    [ "FMOD.ASYNCREADINFO", "structFMOD_1_1ASYNCREADINFO.html", null ],
+    [ "FMOD.ATTRIBUTES_3D", "structFMOD_1_1ATTRIBUTES__3D.html", null ],
+    [ "FMOD.CHANNELCONTROL_DSP_INDEX", "structFMOD_1_1CHANNELCONTROL__DSP__INDEX.html", null ],
+    [ "FMOD.COMPLEX", "structFMOD_1_1COMPLEX.html", null ],
+    [ "FMOD.CONSTANTS", "classFMOD_1_1CONSTANTS.html", null ],
+    [ "FMOD.CPU_USAGE", "structFMOD_1_1CPU__USAGE.html", null ],
+    [ "FMOD.CREATESOUNDEXINFO", "structFMOD_1_1CREATESOUNDEXINFO.html", null ],
+    [ "FMOD.Debug", "structFMOD_1_1Debug.html", null ],
+    [ "FMOD.DSP", "structFMOD_1_1DSP.html", null ],
+    [ "FMOD.DSP_BUFFER_ARRAY", "structFMOD_1_1DSP__BUFFER__ARRAY.html", null ],
+    [ "FMOD.DSP_DATA_PARAMETER_INFO", "structFMOD_1_1DSP__DATA__PARAMETER__INFO.html", null ],
+    [ "FMOD.DSP_DESCRIPTION", "structFMOD_1_1DSP__DESCRIPTION.html", null ],
+    [ "FMOD.DSP_LOUDNESS_METER_INFO_TYPE", "structFMOD_1_1DSP__LOUDNESS__METER__INFO__TYPE.html", null ],
+    [ "FMOD.DSP_LOUDNESS_METER_WEIGHTING_TYPE", "structFMOD_1_1DSP__LOUDNESS__METER__WEIGHTING__TYPE.html", null ],
+    [ "FMOD.DSP_METERING_INFO", "structFMOD_1_1DSP__METERING__INFO.html", null ],
+    [ "FMOD.DSP_METERING_INFO.LEVEL_ARRAY", "structFMOD_1_1DSP__METERING__INFO_1_1LEVEL__ARRAY.html", null ],
+    [ "FMOD.DSP_PARAMETER_3DATTRIBUTES", "structFMOD_1_1DSP__PARAMETER__3DATTRIBUTES.html", null ],
+    [ "FMOD.DSP_PARAMETER_3DATTRIBUTES_MULTI", "structFMOD_1_1DSP__PARAMETER__3DATTRIBUTES__MULTI.html", null ],
+    [ "FMOD.DSP_PARAMETER_ATTENUATION_RANGE", "structFMOD_1_1DSP__PARAMETER__ATTENUATION__RANGE.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC", "structFMOD_1_1DSP__PARAMETER__DESC.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC_BOOL", "structFMOD_1_1DSP__PARAMETER__DESC__BOOL.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC_DATA", "structFMOD_1_1DSP__PARAMETER__DESC__DATA.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC_FLOAT", "structFMOD_1_1DSP__PARAMETER__DESC__FLOAT.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC_INT", "structFMOD_1_1DSP__PARAMETER__DESC__INT.html", null ],
+    [ "FMOD.DSP_PARAMETER_DESC_UNION", "structFMOD_1_1DSP__PARAMETER__DESC__UNION.html", null ],
+    [ "FMOD.DSP_PARAMETER_DYNAMIC_RESPONSE", "structFMOD_1_1DSP__PARAMETER__DYNAMIC__RESPONSE.html", null ],
+    [ "FMOD.DSP_PARAMETER_FFT", "structFMOD_1_1DSP__PARAMETER__FFT.html", null ],
+    [ "FMOD.DSP_PARAMETER_FINITE_LENGTH", "structFMOD_1_1DSP__PARAMETER__FINITE__LENGTH.html", null ],
+    [ "FMOD.DSP_PARAMETER_FLOAT_MAPPING", "structFMOD_1_1DSP__PARAMETER__FLOAT__MAPPING.html", null ],
+    [ "FMOD.DSP_PARAMETER_FLOAT_MAPPING_PIECEWISE_LINEAR", "structFMOD_1_1DSP__PARAMETER__FLOAT__MAPPING__PIECEWISE__LINEAR.html", null ],
+    [ "FMOD.DSP_PARAMETER_OVERALLGAIN", "structFMOD_1_1DSP__PARAMETER__OVERALLGAIN.html", null ],
+    [ "FMOD.DSP_PARAMETER_SIDECHAIN", "structFMOD_1_1DSP__PARAMETER__SIDECHAIN.html", null ],
+    [ "FMOD.DSP_STATE", "structFMOD_1_1DSP__STATE.html", null ],
+    [ "FMOD.DSP_STATE_DFT_FUNCTIONS", "structFMOD_1_1DSP__STATE__DFT__FUNCTIONS.html", null ],
+    [ "FMOD.DSP_STATE_FUNCTIONS", "structFMOD_1_1DSP__STATE__FUNCTIONS.html", null ],
+    [ "FMOD.DSP_STATE_PAN_FUNCTIONS", "structFMOD_1_1DSP__STATE__PAN__FUNCTIONS.html", null ],
+    [ "FMOD.DSPConnection", "structFMOD_1_1DSPConnection.html", null ],
+    [ "FMOD.Error", "classFMOD_1_1Error.html", null ],
+    [ "FMOD.ERRORCALLBACK_INFO", "structFMOD_1_1ERRORCALLBACK__INFO.html", null ],
+    [ "FMOD.Factory", "structFMOD_1_1Factory.html", null ],
+    [ "FMOD.FMODNative", "classFMOD_1_1FMODNative.html", null ],
+    [ "FMOD.Geometry", "structFMOD_1_1Geometry.html", null ],
+    [ "FMOD.GUID", "structFMOD_1_1GUID.html", null ],
+    [ "FMOD.IChannelControl", "interfaceFMOD_1_1IChannelControl.html", [
+      [ "FMOD.Channel", "structFMOD_1_1Channel.html", null ],
+      [ "FMOD.ChannelGroup", "structFMOD_1_1ChannelGroup.html", null ]
     ] ],
-    [ "FMOD.Memory", "struct_f_m_o_d_1_1_memory.html", null ],
-    [ "FMOD.PLUGINLIST", "struct_f_m_o_d_1_1_p_l_u_g_i_n_l_i_s_t.html", null ],
-    [ "FMOD.PORT_INDEX", "struct_f_m_o_d_1_1_p_o_r_t___i_n_d_e_x.html", null ],
-    [ "FMOD.PRESET", "class_f_m_o_d_1_1_p_r_e_s_e_t.html", null ],
-    [ "FMOD.Reverb3D", "struct_f_m_o_d_1_1_reverb3_d.html", null ],
-    [ "FMOD.REVERB_PROPERTIES", "struct_f_m_o_d_1_1_r_e_v_e_r_b___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Sound", "struct_f_m_o_d_1_1_sound.html", null ],
-    [ "FMOD.SoundGroup", "struct_f_m_o_d_1_1_sound_group.html", null ],
-    [ "FMOD.StringHelper", "class_f_m_o_d_1_1_string_helper.html", null ],
-    [ "FMOD.StringWrapper", "struct_f_m_o_d_1_1_string_wrapper.html", null ],
-    [ "FMOD.Studio.ADVANCEDSETTINGS", "struct_f_m_o_d_1_1_studio_1_1_a_d_v_a_n_c_e_d_s_e_t_t_i_n_g_s.html", null ],
-    [ "FMOD.Studio.Bank", "struct_f_m_o_d_1_1_studio_1_1_bank.html", null ],
-    [ "FMOD.Studio.BANK_INFO", "struct_f_m_o_d_1_1_studio_1_1_b_a_n_k___i_n_f_o.html", null ],
-    [ "FMOD.Studio.BUFFER_INFO", "struct_f_m_o_d_1_1_studio_1_1_b_u_f_f_e_r___i_n_f_o.html", null ],
-    [ "FMOD.Studio.BUFFER_USAGE", "struct_f_m_o_d_1_1_studio_1_1_b_u_f_f_e_r___u_s_a_g_e.html", null ],
-    [ "FMOD.Studio.Bus", "struct_f_m_o_d_1_1_studio_1_1_bus.html", null ],
-    [ "FMOD.Studio.COMMAND_INFO", "struct_f_m_o_d_1_1_studio_1_1_c_o_m_m_a_n_d___i_n_f_o.html", null ],
-    [ "FMOD.Studio.CommandReplay", "struct_f_m_o_d_1_1_studio_1_1_command_replay.html", null ],
-    [ "FMOD.Studio.CPU_USAGE", "struct_f_m_o_d_1_1_studio_1_1_c_p_u___u_s_a_g_e.html", null ],
-    [ "FMOD.Studio.EventDescription", "struct_f_m_o_d_1_1_studio_1_1_event_description.html", null ],
-    [ "FMOD.Studio.EventInstance", "struct_f_m_o_d_1_1_studio_1_1_event_instance.html", null ],
-    [ "FMOD.Studio.MEMORY_USAGE", "struct_f_m_o_d_1_1_studio_1_1_m_e_m_o_r_y___u_s_a_g_e.html", null ],
-    [ "FMOD.Studio.PARAMETER_DESCRIPTION", "struct_f_m_o_d_1_1_studio_1_1_p_a_r_a_m_e_t_e_r___d_e_s_c_r_i_p_t_i_o_n.html", null ],
-    [ "FMOD.Studio.PARAMETER_ID", "struct_f_m_o_d_1_1_studio_1_1_p_a_r_a_m_e_t_e_r___i_d.html", null ],
-    [ "FMOD.Studio.PLUGIN_INSTANCE_PROPERTIES", "struct_f_m_o_d_1_1_studio_1_1_p_l_u_g_i_n___i_n_s_t_a_n_c_e___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Studio.PROGRAMMER_SOUND_PROPERTIES", "struct_f_m_o_d_1_1_studio_1_1_p_r_o_g_r_a_m_m_e_r___s_o_u_n_d___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Studio.SOUND_INFO", "struct_f_m_o_d_1_1_studio_1_1_s_o_u_n_d___i_n_f_o.html", null ],
-    [ "FMOD.Studio.STUDIO_VERSION", "class_f_m_o_d_1_1_studio_1_1_s_t_u_d_i_o___v_e_r_s_i_o_n.html", null ],
-    [ "FMOD.Studio.System", "struct_f_m_o_d_1_1_studio_1_1_system.html", null ],
-    [ "FMOD.Studio.TIMELINE_BEAT_PROPERTIES", "struct_f_m_o_d_1_1_studio_1_1_t_i_m_e_l_i_n_e___b_e_a_t___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Studio.TIMELINE_MARKER_PROPERTIES", "struct_f_m_o_d_1_1_studio_1_1_t_i_m_e_l_i_n_e___m_a_r_k_e_r___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Studio.TIMELINE_NESTED_BEAT_PROPERTIES", "struct_f_m_o_d_1_1_studio_1_1_t_i_m_e_l_i_n_e___n_e_s_t_e_d___b_e_a_t___p_r_o_p_e_r_t_i_e_s.html", null ],
-    [ "FMOD.Studio.Union_IntBoolFloatString", "struct_f_m_o_d_1_1_studio_1_1_union___int_bool_float_string.html", null ],
-    [ "FMOD.Studio.USER_PROPERTY", "struct_f_m_o_d_1_1_studio_1_1_u_s_e_r___p_r_o_p_e_r_t_y.html", null ],
-    [ "FMOD.Studio.Util", "struct_f_m_o_d_1_1_studio_1_1_util.html", null ],
-    [ "FMOD.Studio.VCA", "struct_f_m_o_d_1_1_studio_1_1_v_c_a.html", null ],
-    [ "FMOD.System", "struct_f_m_o_d_1_1_system.html", null ],
-    [ "FMOD.TAG", "struct_f_m_o_d_1_1_t_a_g.html", null ],
-    [ "FMOD.Thread", "struct_f_m_o_d_1_1_thread.html", null ],
-    [ "FMOD.VECTOR", "struct_f_m_o_d_1_1_v_e_c_t_o_r.html", null ],
-    [ "FMOD.VERSION", "class_f_m_o_d_1_1_v_e_r_s_i_o_n.html", null ],
+    [ "FMOD.Memory", "structFMOD_1_1Memory.html", null ],
+    [ "FMOD.PLUGINLIST", "structFMOD_1_1PLUGINLIST.html", null ],
+    [ "FMOD.PORT_INDEX", "structFMOD_1_1PORT__INDEX.html", null ],
+    [ "FMOD.PRESET", "classFMOD_1_1PRESET.html", null ],
+    [ "FMOD.Reverb3D", "structFMOD_1_1Reverb3D.html", null ],
+    [ "FMOD.REVERB_PROPERTIES", "structFMOD_1_1REVERB__PROPERTIES.html", null ],
+    [ "FMOD.Sound", "structFMOD_1_1Sound.html", null ],
+    [ "FMOD.SoundGroup", "structFMOD_1_1SoundGroup.html", null ],
+    [ "FMOD.StringHelper", "classFMOD_1_1StringHelper.html", null ],
+    [ "FMOD.StringWrapper", "structFMOD_1_1StringWrapper.html", null ],
+    [ "FMOD.Studio.ADVANCEDSETTINGS", "structFMOD_1_1Studio_1_1ADVANCEDSETTINGS.html", null ],
+    [ "FMOD.Studio.Bank", "structFMOD_1_1Studio_1_1Bank.html", null ],
+    [ "FMOD.Studio.BANK_INFO", "structFMOD_1_1Studio_1_1BANK__INFO.html", null ],
+    [ "FMOD.Studio.BUFFER_INFO", "structFMOD_1_1Studio_1_1BUFFER__INFO.html", null ],
+    [ "FMOD.Studio.BUFFER_USAGE", "structFMOD_1_1Studio_1_1BUFFER__USAGE.html", null ],
+    [ "FMOD.Studio.Bus", "structFMOD_1_1Studio_1_1Bus.html", null ],
+    [ "FMOD.Studio.COMMAND_INFO", "structFMOD_1_1Studio_1_1COMMAND__INFO.html", null ],
+    [ "FMOD.Studio.CommandReplay", "structFMOD_1_1Studio_1_1CommandReplay.html", null ],
+    [ "FMOD.Studio.CPU_USAGE", "structFMOD_1_1Studio_1_1CPU__USAGE.html", null ],
+    [ "FMOD.Studio.EventDescription", "structFMOD_1_1Studio_1_1EventDescription.html", null ],
+    [ "FMOD.Studio.EventInstance", "structFMOD_1_1Studio_1_1EventInstance.html", null ],
+    [ "FMOD.Studio.MEMORY_USAGE", "structFMOD_1_1Studio_1_1MEMORY__USAGE.html", null ],
+    [ "FMOD.Studio.PARAMETER_DESCRIPTION", "structFMOD_1_1Studio_1_1PARAMETER__DESCRIPTION.html", null ],
+    [ "FMOD.Studio.PARAMETER_ID", "structFMOD_1_1Studio_1_1PARAMETER__ID.html", null ],
+    [ "FMOD.Studio.PLUGIN_INSTANCE_PROPERTIES", "structFMOD_1_1Studio_1_1PLUGIN__INSTANCE__PROPERTIES.html", null ],
+    [ "FMOD.Studio.PROGRAMMER_SOUND_PROPERTIES", "structFMOD_1_1Studio_1_1PROGRAMMER__SOUND__PROPERTIES.html", null ],
+    [ "FMOD.Studio.SOUND_INFO", "structFMOD_1_1Studio_1_1SOUND__INFO.html", null ],
+    [ "FMOD.Studio.STUDIO_VERSION", "classFMOD_1_1Studio_1_1STUDIO__VERSION.html", null ],
+    [ "FMOD.Studio.System", "structFMOD_1_1Studio_1_1System.html", null ],
+    [ "FMOD.Studio.TIMELINE_BEAT_PROPERTIES", "structFMOD_1_1Studio_1_1TIMELINE__BEAT__PROPERTIES.html", null ],
+    [ "FMOD.Studio.TIMELINE_MARKER_PROPERTIES", "structFMOD_1_1Studio_1_1TIMELINE__MARKER__PROPERTIES.html", null ],
+    [ "FMOD.Studio.TIMELINE_NESTED_BEAT_PROPERTIES", "structFMOD_1_1Studio_1_1TIMELINE__NESTED__BEAT__PROPERTIES.html", null ],
+    [ "FMOD.Studio.Union_IntBoolFloatString", "structFMOD_1_1Studio_1_1Union__IntBoolFloatString.html", null ],
+    [ "FMOD.Studio.USER_PROPERTY", "structFMOD_1_1Studio_1_1USER__PROPERTY.html", null ],
+    [ "FMOD.Studio.Util", "structFMOD_1_1Studio_1_1Util.html", null ],
+    [ "FMOD.Studio.VCA", "structFMOD_1_1Studio_1_1VCA.html", null ],
+    [ "FMOD.System", "structFMOD_1_1System.html", null ],
+    [ "FMOD.TAG", "structFMOD_1_1TAG.html", null ],
+    [ "FMOD.Thread", "structFMOD_1_1Thread.html", null ],
+    [ "FMOD.VECTOR", "structFMOD_1_1VECTOR.html", null ],
+    [ "FMOD.VERSION", "classFMOD_1_1VERSION.html", null ],
+    [ "Nomad.Audio.Fmod.Private.Repositories.FMODGuidRepository.GUIDCache< FMOD.GUID, string >", "classNomad_1_1Audio_1_1Fmod_1_1Private_1_1Repositories_1_1FMODGuidRepository_1_1GUIDCache.html", null ],
     [ "IAsyncDisposable", null, [
-      [ "Nomad.Core.FileSystem.Streams.IDataStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_data_stream.html", [
-        [ "Nomad.Core.FileSystem.Streams.IFileStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_file_stream.html", [
-          [ "Nomad.Core.FileSystem.Streams.IFileReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_file_read_stream.html", [
-            [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_read_stream.html", null ]
+      [ "Nomad.Core.FileSystem.Streams.IDataStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IDataStream.html", [
+        [ "Nomad.Core.FileSystem.Streams.IFileStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IFileStream.html", [
+          [ "Nomad.Core.FileSystem.Streams.IFileReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IFileReadStream.html", [
+            [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileReadStream.html", null ]
           ] ],
-          [ "Nomad.Core.FileSystem.Streams.IFileWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_file_write_stream.html", [
-            [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_write_stream.html", null ]
+          [ "Nomad.Core.FileSystem.Streams.IFileWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IFileWriteStream.html", [
+            [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileWriteStream.html", null ]
           ] ]
         ] ],
-        [ "Nomad.Core.FileSystem.Streams.IMemoryStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_stream.html", [
-          [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_read_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_write_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_read_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_write_stream.html", null ]
+        [ "Nomad.Core.FileSystem.Streams.IMemoryStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryStream.html", [
+          [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileReadStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileWriteStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryReadStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryWriteStream.html", null ]
         ] ],
-        [ "Nomad.Core.FileSystem.Streams.IReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_read_stream.html", [
-          [ "Nomad.Core.FileSystem.Streams.IFileReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_file_read_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_read_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryReadStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_read_stream.html", null ]
+        [ "Nomad.Core.FileSystem.Streams.IReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IReadStream.html", [
+          [ "Nomad.Core.FileSystem.Streams.IFileReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IFileReadStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryFileReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileReadStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryReadStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryReadStream.html", null ]
         ] ],
-        [ "Nomad.Core.FileSystem.Streams.IWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_write_stream.html", [
-          [ "Nomad.Core.FileSystem.Streams.IFileWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_file_write_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_file_write_stream.html", null ],
-          [ "Nomad.Core.FileSystem.Streams.IMemoryWriteStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_memory_write_stream.html", null ]
+        [ "Nomad.Core.FileSystem.Streams.IWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IWriteStream.html", [
+          [ "Nomad.Core.FileSystem.Streams.IFileWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IFileWriteStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryFileWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryFileWriteStream.html", null ],
+          [ "Nomad.Core.FileSystem.Streams.IMemoryWriteStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IMemoryWriteStream.html", null ]
         ] ],
-        [ "Nomad.FileSystem.Private.BaseStream", "class_nomad_1_1_file_system_1_1_private_1_1_base_stream.html", null ]
+        [ "Nomad.FileSystem.Private.BaseStream", "classNomad_1_1FileSystem_1_1Private_1_1BaseStream.html", null ]
       ] ],
-      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interface_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_i_buffer_handle.html", [
-        [ "Nomad.Core.Memory.Buffers.BufferBase", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_buffer_base.html", [
-          [ "Nomad.Core.Memory.Buffers.NullBufferHandle", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_null_buffer_handle.html", null ],
-          [ "Nomad.Core.Memory.Buffers.PooledBufferHandle", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_pooled_buffer_handle.html", null ],
-          [ "Nomad.Core.Memory.Buffers.SharedBufferHandle", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_shared_buffer_handle.html", null ],
-          [ "Nomad.Core.Memory.Buffers.StandardBufferHandle", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_standard_buffer_handle.html", null ]
+      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interfaceNomad_1_1Core_1_1Memory_1_1Buffers_1_1IBufferHandle.html", [
+        [ "Nomad.Core.Memory.Buffers.BufferBase", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1BufferBase.html", [
+          [ "Nomad.Core.Memory.Buffers.NullBufferHandle", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1NullBufferHandle.html", null ],
+          [ "Nomad.Core.Memory.Buffers.PooledBufferHandle", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1PooledBufferHandle.html", null ],
+          [ "Nomad.Core.Memory.Buffers.SharedBufferHandle", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1SharedBufferHandle.html", null ],
+          [ "Nomad.Core.Memory.Buffers.StandardBufferHandle", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1StandardBufferHandle.html", null ]
         ] ]
       ] ]
     ] ],
-    [ "IAsyncReadRepository", null, [
-      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interface_nomad_1_1_resource_cache_1_1_i_resource_cache_service-2-g.html", [
-        [ "Nomad.ResourceCache.BaseCache< TResource, TId >", "class_nomad_1_1_resource_cache_1_1_base_cache-2-g.html", null ]
+    [ "Nomad.Core.Abstractions.IAsyncReadRepository< ICacheEntry< TResource, TId >, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IAsyncReadRepository.html", [
+      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interfaceNomad_1_1ResourceCache_1_1IResourceCacheService.html", [
+        [ "Nomad.ResourceCache.BaseCache< TResource, TId >", "classNomad_1_1ResourceCache_1_1BaseCache.html", null ]
       ] ]
     ] ],
     [ "IComparable", null, [
-      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interface_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_i_buffer_handle.html", null ]
+      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interfaceNomad_1_1Core_1_1Memory_1_1Buffers_1_1IBufferHandle.html", null ]
     ] ],
+    [ "ICVar", null, [
+      [ "Nomad.Core.CVars.ICVar< T >", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html", null ]
+    ] ],
+    [ "Nomad.Core.CVars.ICVar< LogLevel >", "interfaceNomad_1_1Core_1_1CVars_1_1ICVar.html", null ],
     [ "IDisposable", null, [
-      [ "FMOD.StringHelper.ThreadSafeEncoding", "class_f_m_o_d_1_1_string_helper_1_1_thread_safe_encoding.html", null ],
-      [ "Nomad.Audio.Interfaces.IAudioDevice", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_audio_device.html", null ],
-      [ "Nomad.Audio.Interfaces.IAudioResource", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_audio_resource.html", null ],
-      [ "Nomad.Audio.Interfaces.IChannelRepository", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_channel_repository.html", null ],
-      [ "Nomad.Audio.Interfaces.IGuidRepository< TEventId, TBankId >", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_guid_repository-2-g.html", null ],
-      [ "Nomad.Audio.Interfaces.IListenerService", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_listener_service.html", null ],
-      [ "Nomad.CVars.Interfaces.ICVarLocator", "interface_nomad_1_1_c_vars_1_1_interfaces_1_1_i_c_var_locator.html", null ],
-      [ "Nomad.Console.Interfaces.ICommandLineService", "interface_nomad_1_1_console_1_1_interfaces_1_1_i_command_line_service.html", null ],
-      [ "Nomad.Console.Interfaces.ICommandService", "interface_nomad_1_1_console_1_1_interfaces_1_1_i_command_service.html", null ],
-      [ "Nomad.Core.Abstractions.IStartable", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_startable.html", null ],
-      [ "Nomad.Core.CVars.ICVarSystemService", "interface_nomad_1_1_core_1_1_c_vars_1_1_i_c_var_system_service.html", null ],
-      [ "Nomad.Core.Console.ICommandBuilder", "interface_nomad_1_1_core_1_1_console_1_1_i_command_builder.html", [
-        [ "Nomad.EngineUtils.Private.GodotCommandBuilder", "class_nomad_1_1_engine_utils_1_1_private_1_1_godot_command_builder.html", null ]
+      [ "Nomad.Core.Events.IGameEvent< CVarValueChangedEventArgs< T > >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< TextEnteredEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< CommandExecutedEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< HistoryPrevEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< HistoryNextEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< WindowSizeChangedEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< EmptyEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< ResourceLoadedEventArgs< TId > >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< ResourceUnloadedEventArgs< TId > >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< ResourceLoadFailedEventArgs< TId > >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< SaveBeginEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEvent< LoadBeginEventArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.ResourceCache.IResourceLoader< IAudioResource, string >", "interfaceNomad_1_1Core_1_1ResourceCache_1_1IResourceLoader.html", null ],
+      [ "Nomad.Core.ResourceCache.IResourceLoader< Resource, string >", "interfaceNomad_1_1Core_1_1ResourceCache_1_1IResourceLoader.html", null ],
+      [ "FMOD.StringHelper.ThreadSafeEncoding", "classFMOD_1_1StringHelper_1_1ThreadSafeEncoding.html", null ],
+      [ "Nomad.Audio.Interfaces.IAudioDevice", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IAudioDevice.html", null ],
+      [ "Nomad.Audio.Interfaces.IAudioResource", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IAudioResource.html", null ],
+      [ "Nomad.Audio.Interfaces.IChannelRepository", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IChannelRepository.html", null ],
+      [ "Nomad.Audio.Interfaces.IGuidRepository< TEventId, TBankId >", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IGuidRepository.html", null ],
+      [ "Nomad.Audio.Interfaces.IListenerService", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IListenerService.html", null ],
+      [ "Nomad.CVars.Interfaces.ICVarLocator", "interfaceNomad_1_1CVars_1_1Interfaces_1_1ICVarLocator.html", null ],
+      [ "Nomad.Console.Interfaces.ICommandLineService", "interfaceNomad_1_1Console_1_1Interfaces_1_1ICommandLineService.html", null ],
+      [ "Nomad.Console.Interfaces.ICommandService", "interfaceNomad_1_1Console_1_1Interfaces_1_1ICommandService.html", null ],
+      [ "Nomad.Core.Abstractions.IStartable", "interfaceNomad_1_1Core_1_1Abstractions_1_1IStartable.html", null ],
+      [ "Nomad.Core.CVars.ICVarSystemService", "interfaceNomad_1_1Core_1_1CVars_1_1ICVarSystemService.html", null ],
+      [ "Nomad.Core.Console.ICommandBuilder", "interfaceNomad_1_1Core_1_1Console_1_1ICommandBuilder.html", [
+        [ "Nomad.EngineUtils.Private.GodotCommandBuilder", "classNomad_1_1EngineUtils_1_1Private_1_1GodotCommandBuilder.html", null ]
       ] ],
-      [ "Nomad.Core.EngineUtils.IButton", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_button.html", null ],
-      [ "Nomad.Core.EngineUtils.IConsoleObject", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_console_object.html", null ],
-      [ "Nomad.Core.EngineUtils.IEngineService", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_engine_service.html", [
-        [ "Nomad.EngineUtils.GodotEngineService", "class_nomad_1_1_engine_utils_1_1_godot_engine_service.html", null ]
+      [ "Nomad.Core.EngineUtils.IButton", "interfaceNomad_1_1Core_1_1EngineUtils_1_1IButton.html", null ],
+      [ "Nomad.Core.EngineUtils.IConsoleObject", "interfaceNomad_1_1Core_1_1EngineUtils_1_1IConsoleObject.html", null ],
+      [ "Nomad.Core.EngineUtils.IEngineService", "interfaceNomad_1_1Core_1_1EngineUtils_1_1IEngineService.html", [
+        [ "Nomad.EngineUtils.GodotEngineService", "classNomad_1_1EngineUtils_1_1GodotEngineService.html", null ]
       ] ],
-      [ "Nomad.Core.EngineUtils.ITexture", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_texture.html", null ],
-      [ "Nomad.Core.EngineUtils.IUIComponent", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_u_i_component.html", [
-        [ "Nomad.Core.EngineUtils.ILabel", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_label.html", null ],
-        [ "Nomad.Core.EngineUtils.ITextureRect", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_texture_rect.html", null ]
+      [ "Nomad.Core.EngineUtils.ITexture", "interfaceNomad_1_1Core_1_1EngineUtils_1_1ITexture.html", null ],
+      [ "Nomad.Core.EngineUtils.IUIComponent", "interfaceNomad_1_1Core_1_1EngineUtils_1_1IUIComponent.html", [
+        [ "Nomad.Core.EngineUtils.ILabel", "interfaceNomad_1_1Core_1_1EngineUtils_1_1ILabel.html", null ],
+        [ "Nomad.Core.EngineUtils.ITextureRect", "interfaceNomad_1_1Core_1_1EngineUtils_1_1ITextureRect.html", null ]
       ] ],
-      [ "Nomad.Core.Events.IGameEvent", "interface_nomad_1_1_core_1_1_events_1_1_i_game_event.html", [
-        [ "Nomad.Core.Events.IGameEvent< TArgs >", "interface_nomad_1_1_core_1_1_events_1_1_i_game_event-1-g.html", null ]
+      [ "Nomad.Core.Events.IGameEvent< TArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ],
+      [ "Nomad.Core.Events.IGameEventRegistryService", "interfaceNomad_1_1Core_1_1Events_1_1IGameEventRegistryService.html", [
+        [ "Nomad.Events.GameEventRegistry", "classNomad_1_1Events_1_1GameEventRegistry.html", null ]
       ] ],
-      [ "Nomad.Core.Events.IGameEventRegistryService", "interface_nomad_1_1_core_1_1_events_1_1_i_game_event_registry_service.html", [
-        [ "Nomad.Events.GameEventRegistry", "class_nomad_1_1_events_1_1_game_event_registry.html", null ]
+      [ "Nomad.Core.Events.ISubscriptionGroup", "interfaceNomad_1_1Core_1_1Events_1_1ISubscriptionGroup.html", null ],
+      [ "Nomad.Core.Events.ISubscriptionHandle", "interfaceNomad_1_1Core_1_1Events_1_1ISubscriptionHandle.html", [
+        [ "Nomad.Events.AsyncSubscriptionHandle< TArgs >", "classNomad_1_1Events_1_1AsyncSubscriptionHandle.html", null ],
+        [ "Nomad.Events.SubscriptionHandle< TArgs >", "classNomad_1_1Events_1_1SubscriptionHandle.html", null ]
       ] ],
-      [ "Nomad.Core.Events.ISubscriptionGroup", "interface_nomad_1_1_core_1_1_events_1_1_i_subscription_group.html", null ],
-      [ "Nomad.Core.Events.ISubscriptionHandle", "interface_nomad_1_1_core_1_1_events_1_1_i_subscription_handle.html", [
-        [ "Nomad.Events.AsyncSubscriptionHandle< TArgs >", "class_nomad_1_1_events_1_1_async_subscription_handle-1-g.html", null ],
-        [ "Nomad.Events.SubscriptionHandle< TArgs >", "class_nomad_1_1_events_1_1_subscription_handle-1-g.html", null ]
-      ] ],
-      [ "Nomad.Core.FileSystem.IFileSystem", "interface_nomad_1_1_core_1_1_file_system_1_1_i_file_system.html", null ],
-      [ "Nomad.Core.FileSystem.Streams.IDataStream", "interface_nomad_1_1_core_1_1_file_system_1_1_streams_1_1_i_data_stream.html", null ],
-      [ "Nomad.Core.Input.IInputSystem", "interface_nomad_1_1_core_1_1_input_1_1_i_input_system.html", null ],
-      [ "Nomad.Core.Logger.ILoggerCategory", "interface_nomad_1_1_core_1_1_logger_1_1_i_logger_category.html", null ],
-      [ "Nomad.Core.Logger.ILoggerService", "interface_nomad_1_1_core_1_1_logger_1_1_i_logger_service.html", null ],
-      [ "Nomad.Core.Logger.ILoggerSink", "interface_nomad_1_1_core_1_1_logger_1_1_i_logger_sink.html", [
-        [ "Nomad.Core.Logger.SinkBase", "class_nomad_1_1_core_1_1_logger_1_1_sink_base.html", [
-          [ "Nomad.Logger.Private.Sinks.FileSink", "class_nomad_1_1_logger_1_1_private_1_1_sinks_1_1_file_sink.html", null ]
+      [ "Nomad.Core.FileSystem.IFileSystem", "interfaceNomad_1_1Core_1_1FileSystem_1_1IFileSystem.html", null ],
+      [ "Nomad.Core.FileSystem.Streams.IDataStream", "interfaceNomad_1_1Core_1_1FileSystem_1_1Streams_1_1IDataStream.html", null ],
+      [ "Nomad.Core.Input.IInputSystem", "interfaceNomad_1_1Core_1_1Input_1_1IInputSystem.html", null ],
+      [ "Nomad.Core.Logger.ILoggerCategory", "interfaceNomad_1_1Core_1_1Logger_1_1ILoggerCategory.html", null ],
+      [ "Nomad.Core.Logger.ILoggerService", "interfaceNomad_1_1Core_1_1Logger_1_1ILoggerService.html", null ],
+      [ "Nomad.Core.Logger.ILoggerSink", "interfaceNomad_1_1Core_1_1Logger_1_1ILoggerSink.html", [
+        [ "Nomad.Core.Logger.SinkBase", "classNomad_1_1Core_1_1Logger_1_1SinkBase.html", [
+          [ "Nomad.Logger.Private.Sinks.FileSink", "classNomad_1_1Logger_1_1Private_1_1Sinks_1_1FileSink.html", null ]
         ] ]
       ] ],
-      [ "Nomad.Core.Memory.IObjectPool< TObject >", "interface_nomad_1_1_core_1_1_memory_1_1_i_object_pool-1-g.html", [
-        [ "Nomad.Core.Memory.BasicObjectPool< T >", "class_nomad_1_1_core_1_1_memory_1_1_basic_object_pool-1-g.html", null ],
-        [ "Nomad.Core.Memory.UnlockedObjectPool< T, TFactory >", "class_nomad_1_1_core_1_1_memory_1_1_unlocked_object_pool-2-g.html", null ]
+      [ "Nomad.Core.Memory.IObjectPool< TObject >", "interfaceNomad_1_1Core_1_1Memory_1_1IObjectPool.html", null ],
+      [ "Nomad.Core.NomadFrameworkBootstrapper", "classNomad_1_1Core_1_1NomadFrameworkBootstrapper.html", null ],
+      [ "Nomad.Core.OnlineServices.IAchievementService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1IAchievementService.html", null ],
+      [ "Nomad.Core.OnlineServices.ICloudStorageService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1ICloudStorageService.html", null ],
+      [ "Nomad.Core.OnlineServices.ILobbyService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1ILobbyService.html", [
+        [ "Nomad.OnlineServices.Steam.Private.Services.SteamLobbyService", "classNomad_1_1OnlineServices_1_1Steam_1_1Private_1_1Services_1_1SteamLobbyService.html", null ]
       ] ],
-      [ "Nomad.Core.NomadFrameworkBootstrapper", "class_nomad_1_1_core_1_1_nomad_framework_bootstrapper.html", null ],
-      [ "Nomad.Core.OnlineServices.IAchievementService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_achievement_service.html", null ],
-      [ "Nomad.Core.OnlineServices.ICloudStorageService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_cloud_storage_service.html", null ],
-      [ "Nomad.Core.OnlineServices.ILobbyService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_lobby_service.html", [
-        [ "Nomad.OnlineServices.Steam.Private.Services.SteamLobbyService", "class_nomad_1_1_online_services_1_1_steam_1_1_private_1_1_services_1_1_steam_lobby_service.html", null ]
+      [ "Nomad.Core.OnlineServices.IMatchMakingService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1IMatchMakingService.html", null ],
+      [ "Nomad.Core.OnlineServices.IOnlinePlatformService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1IOnlinePlatformService.html", null ],
+      [ "Nomad.Core.ResourceCache.IResourceLoader< TResource, TId >", "interfaceNomad_1_1Core_1_1ResourceCache_1_1IResourceLoader.html", null ],
+      [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceLocator", "interfaceNomad_1_1Core_1_1ServiceRegistry_1_1Interfaces_1_1IServiceLocator.html", [
+        [ "Nomad.Core.ServiceRegistry.Services.ServiceLocator", "classNomad_1_1Core_1_1ServiceRegistry_1_1Services_1_1ServiceLocator.html", null ]
       ] ],
-      [ "Nomad.Core.OnlineServices.IMatchMakingService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_match_making_service.html", null ],
-      [ "Nomad.Core.OnlineServices.IOnlinePlatformService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_online_platform_service.html", null ],
-      [ "Nomad.Core.ResourceCache.IResourceLoader", "interface_nomad_1_1_core_1_1_resource_cache_1_1_i_resource_loader.html", [
-        [ "Nomad.Core.ResourceCache.IResourceLoader< TResource, TId >", "interface_nomad_1_1_core_1_1_resource_cache_1_1_i_resource_loader-2-g.html", null ]
+      [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceScope", "interfaceNomad_1_1Core_1_1ServiceRegistry_1_1Interfaces_1_1IServiceScope.html", null ],
+      [ "Nomad.GodotServer.Rendering.Interfaces.IEntitySystemService", "interfaceNomad_1_1GodotServer_1_1Rendering_1_1Interfaces_1_1IEntitySystemService.html", [
+        [ "Nomad.GodotServer.Rendering.Interfaces.IAnimationService", "interfaceNomad_1_1GodotServer_1_1Rendering_1_1Interfaces_1_1IAnimationService.html", null ]
       ] ],
-      [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceLocator", "interface_nomad_1_1_core_1_1_service_registry_1_1_interfaces_1_1_i_service_locator.html", [
-        [ "Nomad.Core.ServiceRegistry.Services.ServiceLocator", "class_nomad_1_1_core_1_1_service_registry_1_1_services_1_1_service_locator.html", null ]
+      [ "Nomad.GodotServer.Rendering.Interfaces.IRenderEntity", "interfaceNomad_1_1GodotServer_1_1Rendering_1_1Interfaces_1_1IRenderEntity.html", [
+        [ "Nomad.GodotServer.Rendering.Interfaces.IAnimationEntity", "interfaceNomad_1_1GodotServer_1_1Rendering_1_1Interfaces_1_1IAnimationEntity.html", null ]
       ] ],
-      [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceScope", "interface_nomad_1_1_core_1_1_service_registry_1_1_interfaces_1_1_i_service_scope.html", null ],
-      [ "Nomad.GodotServer.Rendering.Interfaces.IEntitySystemService", "interface_nomad_1_1_godot_server_1_1_rendering_1_1_interfaces_1_1_i_entity_system_service.html", [
-        [ "Nomad.GodotServer.Rendering.Interfaces.IAnimationService", "interface_nomad_1_1_godot_server_1_1_rendering_1_1_interfaces_1_1_i_animation_service.html", null ]
-      ] ],
-      [ "Nomad.GodotServer.Rendering.Interfaces.IRenderEntity", "interface_nomad_1_1_godot_server_1_1_rendering_1_1_interfaces_1_1_i_render_entity.html", [
-        [ "Nomad.GodotServer.Rendering.Interfaces.IAnimationEntity", "interface_nomad_1_1_godot_server_1_1_rendering_1_1_interfaces_1_1_i_animation_entity.html", null ]
-      ] ],
-      [ "Nomad.Input.Interfaces.IInputAction", "interface_nomad_1_1_input_1_1_interfaces_1_1_i_input_action.html", null ],
-      [ "Nomad.OnlineServices.Steam.Private.Services.LobbyServices.LobbyLocator", "class_nomad_1_1_online_services_1_1_steam_1_1_private_1_1_services_1_1_lobby_services_1_1_lobby_locator.html", null ],
-      [ "Nomad.ResourceCache.ICacheEntry< TResource, TId >", "interface_nomad_1_1_resource_cache_1_1_i_cache_entry-2-g.html", null ],
-      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interface_nomad_1_1_resource_cache_1_1_i_resource_cache_service-2-g.html", null ],
-      [ "Nomad.Save.Interfaces.ISaveReaderService", "interface_nomad_1_1_save_1_1_interfaces_1_1_i_save_reader_service.html", null ],
-      [ "Nomad.Save.Interfaces.ISaveSectionReader", "interface_nomad_1_1_save_1_1_interfaces_1_1_i_save_section_reader.html", null ],
-      [ "Nomad.Save.Interfaces.ISaveSectionWriter", "interface_nomad_1_1_save_1_1_interfaces_1_1_i_save_section_writer.html", null ],
-      [ "Nomad.Save.Interfaces.ISaveWriterService", "interface_nomad_1_1_save_1_1_interfaces_1_1_i_save_writer_service.html", null ],
-      [ "Nomad.Save.Services.ISaveDataProvider", "interface_nomad_1_1_save_1_1_services_1_1_i_save_data_provider.html", null ]
+      [ "Nomad.Input.Interfaces.IInputAction", "interfaceNomad_1_1Input_1_1Interfaces_1_1IInputAction.html", null ],
+      [ "Nomad.OnlineServices.Steam.Private.Services.LobbyServices.LobbyLocator", "classNomad_1_1OnlineServices_1_1Steam_1_1Private_1_1Services_1_1LobbyServices_1_1LobbyLocator.html", null ],
+      [ "Nomad.ResourceCache.ICacheEntry< TResource, TId >", "interfaceNomad_1_1ResourceCache_1_1ICacheEntry.html", null ],
+      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interfaceNomad_1_1ResourceCache_1_1IResourceCacheService.html", null ],
+      [ "Nomad.Save.Interfaces.ISaveReaderService", "interfaceNomad_1_1Save_1_1Interfaces_1_1ISaveReaderService.html", null ],
+      [ "Nomad.Save.Interfaces.ISaveSectionReader", "interfaceNomad_1_1Save_1_1Interfaces_1_1ISaveSectionReader.html", null ],
+      [ "Nomad.Save.Interfaces.ISaveSectionWriter", "interfaceNomad_1_1Save_1_1Interfaces_1_1ISaveSectionWriter.html", null ],
+      [ "Nomad.Save.Interfaces.ISaveWriterService", "interfaceNomad_1_1Save_1_1Interfaces_1_1ISaveWriterService.html", null ],
+      [ "Nomad.Save.Services.ISaveDataProvider", "interfaceNomad_1_1Save_1_1Services_1_1ISaveDataProvider.html", null ]
+    ] ],
+    [ "Nomad.Core.Abstractions.IEntity< TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IEntity.html", [
+      [ "Nomad.Core.Abstractions.IAggregateRoot< TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IAggregateRoot.html", null ],
+      [ "Nomad.ResourceCache.ICacheEntry< TResource, TId >", "interfaceNomad_1_1ResourceCache_1_1ICacheEntry.html", null ]
     ] ],
     [ "IEquatable", null, [
-      [ "Nomad.Core.Abstractions.IEntity< TId >", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_entity-1-g.html", [
-        [ "Nomad.Core.Abstractions.IAggregateRoot< TId >", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_aggregate_root-1-g.html", null ],
-        [ "Nomad.ResourceCache.ICacheEntry< TResource, TId >", "interface_nomad_1_1_resource_cache_1_1_i_cache_entry-2-g.html", null ]
-      ] ],
-      [ "Nomad.Core.Abstractions.IEntity< TSelf, TId >", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_entity-2-g.html", null ],
-      [ "Nomad.Core.Abstractions.IValueObject", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_value_object.html", null ],
-      [ "Nomad.Core.Abstractions.IValueObject< TSelf >", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_value_object-1-g.html", null ],
-      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interface_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_i_buffer_handle.html", null ],
-      [ "Nomad.Core.ServiceRegistry.Services.ServiceDescriptor", "class_nomad_1_1_core_1_1_service_registry_1_1_services_1_1_service_descriptor.html", null ],
-      [ "Nomad.Core.Util.InternString", "struct_nomad_1_1_core_1_1_util_1_1_intern_string.html", null ],
-      [ "Nomad.Core.Util.Math.Vector2", "struct_nomad_1_1_core_1_1_util_1_1_math_1_1_vector2.html", null ]
+      [ "Nomad.Core.Abstractions.IEntity< TSelf, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IEntity.html", null ],
+      [ "Nomad.Core.Abstractions.IEntity< TSelf, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IEntity.html", null ],
+      [ "Nomad.Core.Abstractions.IValueObject< TSelf >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IValueObject.html", null ],
+      [ "Nomad.Core.Abstractions.IValueObject< TSelf >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IValueObject.html", null ],
+      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interfaceNomad_1_1Core_1_1Memory_1_1Buffers_1_1IBufferHandle.html", null ],
+      [ "Nomad.Core.ServiceRegistry.Services.ServiceDescriptor", "classNomad_1_1Core_1_1ServiceRegistry_1_1Services_1_1ServiceDescriptor.html", null ],
+      [ "Nomad.Core.Util.InternString", "structNomad_1_1Core_1_1Util_1_1InternString.html", null ],
+      [ "Nomad.Core.Util.Math.Vector2", "structNomad_1_1Core_1_1Util_1_1Math_1_1Vector2.html", null ]
     ] ],
+    [ "IGameEvent", null, [
+      [ "Nomad.Core.Events.IGameEvent< TArgs >", "interfaceNomad_1_1Core_1_1Events_1_1IGameEvent.html", null ]
+    ] ],
+    [ "Nomad.Audio.Interfaces.IGuidRepository< FMOD.GUID, FMOD.GUID >", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IGuidRepository.html", null ],
     [ "IMemoryOwner", null, [
-      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interface_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_i_buffer_handle.html", null ]
+      [ "Nomad.Core.Memory.Buffers.IBufferHandle", "interfaceNomad_1_1Core_1_1Memory_1_1Buffers_1_1IBufferHandle.html", null ]
+    ] ],
+    [ "Nomad.Core.Memory.IObjectPool< T >", "interfaceNomad_1_1Core_1_1Memory_1_1IObjectPool.html", [
+      [ "Nomad.Core.Memory.BasicObjectPool< T >", "classNomad_1_1Core_1_1Memory_1_1BasicObjectPool.html", null ],
+      [ "Nomad.Core.Memory.UnlockedObjectPool< T, TFactory >", "classNomad_1_1Core_1_1Memory_1_1UnlockedObjectPool.html", null ]
     ] ],
     [ "IProducerConsumerCollection", null, [
-      [ "Nomad.Core.Collections.LockFreeQueue< T >", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_queue-1-g.html", null ]
+      [ "Nomad.Core.Collections.LockFreeQueue< T >", "classNomad_1_1Core_1_1Collections_1_1LockFreeQueue.html", null ]
     ] ],
-    [ "IReadRepository", null, [
-      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interface_nomad_1_1_resource_cache_1_1_i_resource_cache_service-2-g.html", null ]
+    [ "Nomad.Core.Abstractions.IReadRepository< ICacheEntry< TResource, TId >, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IReadRepository.html", [
+      [ "Nomad.ResourceCache.IResourceCacheService< TResource, TId >", "interfaceNomad_1_1ResourceCache_1_1IResourceCacheService.html", null ]
+    ] ],
+    [ "Nomad.ResourceCache.IResourceCacheService< IAudioResource, string >", "interfaceNomad_1_1ResourceCache_1_1IResourceCacheService.html", null ],
+    [ "IResourceLoader", null, [
+      [ "Nomad.Core.ResourceCache.IResourceLoader< TResource, TId >", "interfaceNomad_1_1Core_1_1ResourceCache_1_1IResourceLoader.html", null ]
     ] ],
     [ "LineEdit", null, [
-      [ "Nomad.EngineUtils.Private.GodotCommandBuilder", "class_nomad_1_1_engine_utils_1_1_private_1_1_godot_command_builder.html", null ]
+      [ "Nomad.EngineUtils.Private.GodotCommandBuilder", "classNomad_1_1EngineUtils_1_1Private_1_1GodotCommandBuilder.html", null ]
     ] ],
-    [ "Nomad.Audio.Fmod.FMODBootstrapper", "class_nomad_1_1_audio_1_1_fmod_1_1_f_m_o_d_bootstrapper.html", null ],
-    [ "Nomad.Audio.Fmod.FMODValidator", "class_nomad_1_1_audio_1_1_fmod_1_1_f_m_o_d_validator.html", null ],
-    [ "Nomad.Audio.Fmod.Private.Registries.FMODCVarRegistry", "class_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_registries_1_1_f_m_o_d_c_var_registry.html", null ],
-    [ "Nomad.Audio.Fmod.Private.Repositories.FMODChannelStealTracker.StolenChannelData", "struct_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_repositories_1_1_f_m_o_d_channel_steal_tracker_1_1_stolen_channel_data.html", null ],
-    [ "Nomad.Audio.Fmod.Private.Repositories.FMODGuidRepository.GUIDCache&lt; TGuid, TId &gt;", "class_nomad_1_1_audio_1_1_fmod_1_1_private_1_1_repositories_1_1_f_m_o_d_guid_repository_1_1_g_u_i_d_cache-2-g.html", null ],
-    [ "Nomad.Audio.Interfaces.IAudioEmitter", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_audio_emitter.html", null ],
-    [ "Nomad.Audio.Interfaces.IEmitterFactory", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_emitter_factory.html", null ],
-    [ "Nomad.Audio.Interfaces.IEventCollection", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_event_collection.html", null ],
-    [ "Nomad.Audio.Interfaces.IMusicService", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_music_service.html", null ],
-    [ "Nomad.Audio.Interfaces.IParameterCollection", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_parameter_collection.html", null ],
-    [ "Nomad.Audio.ValueObjects.BankHandle", "struct_nomad_1_1_audio_1_1_value_objects_1_1_bank_handle.html", null ],
-    [ "Nomad.Audio.ValueObjects.ChannelGroupHandle", "struct_nomad_1_1_audio_1_1_value_objects_1_1_channel_group_handle.html", null ],
-    [ "Nomad.Audio.ValueObjects.ChannelHandle", "struct_nomad_1_1_audio_1_1_value_objects_1_1_channel_handle.html", null ],
-    [ "Nomad.Audio.ValueObjects.EventHandle", "struct_nomad_1_1_audio_1_1_value_objects_1_1_event_handle.html", null ],
-    [ "Nomad.Console.Interfaces.IHistory", "interface_nomad_1_1_console_1_1_interfaces_1_1_i_history.html", null ],
-    [ "Nomad.Core.Abstractions.IAsyncReadRepository&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_async_read_repository-2-g.html", null ],
-    [ "Nomad.Core.Abstractions.IAsyncWriteRepository&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_async_write_repository-2-g.html", null ],
-    [ "Nomad.Core.Abstractions.IBootstrapper", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_bootstrapper.html", [
-      [ "Nomad.CVars.CVarBootstrapper", "class_nomad_1_1_c_vars_1_1_c_var_bootstrapper.html", null ],
-      [ "Nomad.Console.ConsoleBootstrapper", "class_nomad_1_1_console_1_1_console_bootstrapper.html", null ],
-      [ "Nomad.Events.EventBootstrapper", "class_nomad_1_1_events_1_1_event_bootstrapper.html", null ],
-      [ "Nomad.FileSystem.FileSystemBootstrapper", "class_nomad_1_1_file_system_1_1_file_system_bootstrapper.html", null ],
-      [ "Nomad.Logger.LoggerBootstrapper", "class_nomad_1_1_logger_1_1_logger_bootstrapper.html", null ],
-      [ "Nomad.Save.SaveBootstrapper", "class_nomad_1_1_save_1_1_save_bootstrapper.html", null ]
+    [ "Nomad.Core.Collections.LockFreePooledQueue< string >", "classNomad_1_1Core_1_1Collections_1_1LockFreePooledQueue.html", null ],
+    [ "Nomad.Core.Collections.LockFreeQueue< InputEventData >", "classNomad_1_1Core_1_1Collections_1_1LockFreeQueue.html", null ],
+    [ "Nomad.Audio.Fmod.FMODBootstrapper", "classNomad_1_1Audio_1_1Fmod_1_1FMODBootstrapper.html", null ],
+    [ "Nomad.Audio.Fmod.FMODValidator", "classNomad_1_1Audio_1_1Fmod_1_1FMODValidator.html", null ],
+    [ "Nomad.Audio.Fmod.Private.Registries.FMODCVarRegistry", "classNomad_1_1Audio_1_1Fmod_1_1Private_1_1Registries_1_1FMODCVarRegistry.html", null ],
+    [ "Nomad.Audio.Fmod.Private.Repositories.FMODChannelStealTracker.StolenChannelData", "structNomad_1_1Audio_1_1Fmod_1_1Private_1_1Repositories_1_1FMODChannelStealTracker_1_1StolenChannelData.html", null ],
+    [ "Nomad.Audio.Fmod.Private.Repositories.FMODGuidRepository.GUIDCache< TGuid, TId >", "classNomad_1_1Audio_1_1Fmod_1_1Private_1_1Repositories_1_1FMODGuidRepository_1_1GUIDCache.html", null ],
+    [ "Nomad.Audio.Interfaces.IAudioEmitter", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IAudioEmitter.html", null ],
+    [ "Nomad.Audio.Interfaces.IEmitterFactory", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IEmitterFactory.html", null ],
+    [ "Nomad.Audio.Interfaces.IEventCollection", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IEventCollection.html", null ],
+    [ "Nomad.Audio.Interfaces.IMusicService", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IMusicService.html", null ],
+    [ "Nomad.Audio.Interfaces.IParameterCollection", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IParameterCollection.html", null ],
+    [ "Nomad.Audio.ValueObjects.BankHandle", "structNomad_1_1Audio_1_1ValueObjects_1_1BankHandle.html", null ],
+    [ "Nomad.Audio.ValueObjects.ChannelGroupHandle", "structNomad_1_1Audio_1_1ValueObjects_1_1ChannelGroupHandle.html", null ],
+    [ "Nomad.Audio.ValueObjects.ChannelHandle", "structNomad_1_1Audio_1_1ValueObjects_1_1ChannelHandle.html", null ],
+    [ "Nomad.Audio.ValueObjects.EventHandle", "structNomad_1_1Audio_1_1ValueObjects_1_1EventHandle.html", null ],
+    [ "Nomad.Console.Interfaces.IHistory", "interfaceNomad_1_1Console_1_1Interfaces_1_1IHistory.html", null ],
+    [ "Nomad.Core.Abstractions.IAsyncReadRepository< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IAsyncReadRepository.html", null ],
+    [ "Nomad.Core.Abstractions.IAsyncWriteRepository< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IAsyncWriteRepository.html", null ],
+    [ "Nomad.Core.Abstractions.IBootstrapper", "interfaceNomad_1_1Core_1_1Abstractions_1_1IBootstrapper.html", [
+      [ "Nomad.CVars.CVarBootstrapper", "classNomad_1_1CVars_1_1CVarBootstrapper.html", null ],
+      [ "Nomad.Console.ConsoleBootstrapper", "classNomad_1_1Console_1_1ConsoleBootstrapper.html", null ],
+      [ "Nomad.Events.EventBootstrapper", "classNomad_1_1Events_1_1EventBootstrapper.html", null ],
+      [ "Nomad.FileSystem.FileSystemBootstrapper", "classNomad_1_1FileSystem_1_1FileSystemBootstrapper.html", null ],
+      [ "Nomad.Logger.LoggerBootstrapper", "classNomad_1_1Logger_1_1LoggerBootstrapper.html", null ],
+      [ "Nomad.Save.SaveBootstrapper", "classNomad_1_1Save_1_1SaveBootstrapper.html", null ]
     ] ],
-    [ "Nomad.Core.Abstractions.ILazyEntity&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_lazy_entity-2-g.html", null ],
-    [ "Nomad.Core.Abstractions.IReadOnlyRepository&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_read_only_repository-2-g.html", null ],
-    [ "Nomad.Core.Abstractions.IReadRepository&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_read_repository-2-g.html", null ],
-    [ "Nomad.Core.Abstractions.IWriteRepository&lt; TEntity, TId &gt;", "interface_nomad_1_1_core_1_1_abstractions_1_1_i_write_repository-2-g.html", null ],
-    [ "Nomad.Core.Audio.IAudioSystem", "interface_nomad_1_1_core_1_1_audio_1_1_i_audio_system.html", null ],
-    [ "Nomad.Core.Collections.LockFreePooledQueue&lt; T &gt;", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_pooled_queue-1-g.html", null ],
-    [ "Nomad.Core.Collections.LockFreePooledQueue&lt; T &gt;.NodePool", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_pooled_queue-1-g_1_1_node_pool.html", null ],
-    [ "Nomad.Core.Collections.LockFreePooledQueue&lt; T &gt;.PooledNode", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_pooled_queue-1-g_1_1_pooled_node.html", null ],
-    [ "Nomad.Core.Collections.LockFreeQueue&lt; T &gt;.Node", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_queue-1-g_1_1_node.html", null ],
-    [ "Nomad.Core.Collections.LockFreeRingBuffer&lt; T &gt;", "class_nomad_1_1_core_1_1_collections_1_1_lock_free_ring_buffer-1-g.html", null ],
-    [ "Nomad.Core.Collections.Native.NativeStack&lt; T &gt;", "struct_nomad_1_1_core_1_1_collections_1_1_native_1_1_native_stack-1-g.html", null ],
-    [ "Nomad.Core.Compatibility.Guards.ArgumentGuard", "class_nomad_1_1_core_1_1_compatibility_1_1_guards_1_1_argument_guard.html", null ],
-    [ "Nomad.Core.Compatibility.Guards.MemoryGuard", "class_nomad_1_1_core_1_1_compatibility_1_1_guards_1_1_memory_guard.html", null ],
-    [ "Nomad.Core.Compatibility.Guards.RangeGuard", "class_nomad_1_1_core_1_1_compatibility_1_1_guards_1_1_range_guard.html", null ],
-    [ "Nomad.Core.Compatibility.Guards.StateGuard", "class_nomad_1_1_core_1_1_compatibility_1_1_guards_1_1_state_guard.html", null ],
-    [ "Nomad.Core.Compatibility.Guards.ThreadGuard", "class_nomad_1_1_core_1_1_compatibility_1_1_guards_1_1_thread_guard.html", null ],
-    [ "Nomad.Core.Console.CommandExecutedEventArgs", "struct_nomad_1_1_core_1_1_console_1_1_command_executed_event_args.html", null ],
-    [ "Nomad.Core.Console.HistoryNextEventArgs", "struct_nomad_1_1_core_1_1_console_1_1_history_next_event_args.html", null ],
-    [ "Nomad.Core.Console.HistoryPrevEventArgs", "struct_nomad_1_1_core_1_1_console_1_1_history_prev_event_args.html", null ],
-    [ "Nomad.Core.Console.TextEnteredEventArgs", "struct_nomad_1_1_core_1_1_console_1_1_text_entered_event_args.html", null ],
-    [ "Nomad.Core.Constants", "class_nomad_1_1_core_1_1_constants.html", null ],
-    [ "Nomad.Core.Constants.Audio", "class_nomad_1_1_core_1_1_constants_1_1_audio.html", null ],
-    [ "Nomad.Core.Constants.Commands", "class_nomad_1_1_core_1_1_constants_1_1_commands.html", null ],
-    [ "Nomad.Core.Constants.Commands.Console", "class_nomad_1_1_core_1_1_constants_1_1_commands_1_1_console.html", null ],
-    [ "Nomad.Core.Constants.CVars", "class_nomad_1_1_core_1_1_constants_1_1_c_vars.html", null ],
-    [ "Nomad.Core.Constants.CVars.Accessibility", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_accessibility.html", null ],
-    [ "Nomad.Core.Constants.CVars.Audio", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_audio.html", null ],
-    [ "Nomad.Core.Constants.CVars.Audio.FMOD", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_audio_1_1_f_m_o_d.html", null ],
-    [ "Nomad.Core.Constants.CVars.Console", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_console.html", null ],
-    [ "Nomad.Core.Constants.CVars.Display", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_display.html", null ],
-    [ "Nomad.Core.Constants.CVars.Graphics", "class_nomad_1_1_core_1_1_constants_1_1_c_vars_1_1_graphics.html", null ],
-    [ "Nomad.Core.Constants.Events", "class_nomad_1_1_core_1_1_constants_1_1_events.html", null ],
-    [ "Nomad.Core.Constants.Events.Console", "class_nomad_1_1_core_1_1_constants_1_1_events_1_1_console.html", null ],
-    [ "Nomad.Core.Constants.Events.CVars", "class_nomad_1_1_core_1_1_constants_1_1_events_1_1_c_vars.html", null ],
-    [ "Nomad.Core.Constants.Events.EngineUtils", "class_nomad_1_1_core_1_1_constants_1_1_events_1_1_engine_utils.html", null ],
-    [ "Nomad.Core.Constants.Events.Rendering", "class_nomad_1_1_core_1_1_constants_1_1_events_1_1_rendering.html", null ],
-    [ "Nomad.Core.Constants.Events.ResourceCache", "class_nomad_1_1_core_1_1_constants_1_1_events_1_1_resource_cache.html", null ],
-    [ "Nomad.Core.Constants.Multiplayer", "class_nomad_1_1_core_1_1_constants_1_1_multiplayer.html", null ],
-    [ "Nomad.Core.CVars.CVarTypeExtensions", "class_nomad_1_1_core_1_1_c_vars_1_1_c_var_type_extensions.html", null ],
-    [ "Nomad.Core.CVars.CVarValueChangedEventArgs&lt; T &gt;", "struct_nomad_1_1_core_1_1_c_vars_1_1_c_var_value_changed_event_args-1-g.html", null ],
-    [ "Nomad.Core.CVars.ICVar", "interface_nomad_1_1_core_1_1_c_vars_1_1_i_c_var.html", [
-      [ "Nomad.Core.CVars.ICVar< T >", "interface_nomad_1_1_core_1_1_c_vars_1_1_i_c_var-1-g.html", null ]
+    [ "Nomad.Core.Abstractions.ILazyEntity< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1ILazyEntity.html", null ],
+    [ "Nomad.Core.Abstractions.IReadOnlyRepository< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IReadOnlyRepository.html", null ],
+    [ "Nomad.Core.Abstractions.IReadRepository< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IReadRepository.html", null ],
+    [ "Nomad.Core.Abstractions.IWriteRepository< TEntity, TId >", "interfaceNomad_1_1Core_1_1Abstractions_1_1IWriteRepository.html", null ],
+    [ "Nomad.Core.Audio.IAudioSystem", "interfaceNomad_1_1Core_1_1Audio_1_1IAudioSystem.html", null ],
+    [ "Nomad.Core.Collections.LockFreePooledQueue< T >", "classNomad_1_1Core_1_1Collections_1_1LockFreePooledQueue.html", null ],
+    [ "Nomad.Core.Collections.LockFreePooledQueue< T >.NodePool", "classNomad_1_1Core_1_1Collections_1_1LockFreePooledQueue_1_1NodePool.html", null ],
+    [ "Nomad.Core.Collections.LockFreePooledQueue< T >.PooledNode", "classNomad_1_1Core_1_1Collections_1_1LockFreePooledQueue_1_1PooledNode.html", null ],
+    [ "Nomad.Core.Collections.LockFreeQueue< T >.Node", "classNomad_1_1Core_1_1Collections_1_1LockFreeQueue_1_1Node.html", null ],
+    [ "Nomad.Core.Collections.LockFreeRingBuffer< T >", "classNomad_1_1Core_1_1Collections_1_1LockFreeRingBuffer.html", null ],
+    [ "Nomad.Core.Collections.Native.NativeStack< T >", "structNomad_1_1Core_1_1Collections_1_1Native_1_1NativeStack.html", null ],
+    [ "Nomad.Core.Compatibility.Guards.ArgumentGuard", "classNomad_1_1Core_1_1Compatibility_1_1Guards_1_1ArgumentGuard.html", null ],
+    [ "Nomad.Core.Compatibility.Guards.MemoryGuard", "classNomad_1_1Core_1_1Compatibility_1_1Guards_1_1MemoryGuard.html", null ],
+    [ "Nomad.Core.Compatibility.Guards.RangeGuard", "classNomad_1_1Core_1_1Compatibility_1_1Guards_1_1RangeGuard.html", null ],
+    [ "Nomad.Core.Compatibility.Guards.StateGuard", "classNomad_1_1Core_1_1Compatibility_1_1Guards_1_1StateGuard.html", null ],
+    [ "Nomad.Core.Compatibility.Guards.ThreadGuard", "classNomad_1_1Core_1_1Compatibility_1_1Guards_1_1ThreadGuard.html", null ],
+    [ "Nomad.Core.Console.CommandExecutedEventArgs", "structNomad_1_1Core_1_1Console_1_1CommandExecutedEventArgs.html", null ],
+    [ "Nomad.Core.Console.HistoryNextEventArgs", "structNomad_1_1Core_1_1Console_1_1HistoryNextEventArgs.html", null ],
+    [ "Nomad.Core.Console.HistoryPrevEventArgs", "structNomad_1_1Core_1_1Console_1_1HistoryPrevEventArgs.html", null ],
+    [ "Nomad.Core.Console.TextEnteredEventArgs", "structNomad_1_1Core_1_1Console_1_1TextEnteredEventArgs.html", null ],
+    [ "Nomad.Core.Constants", "classNomad_1_1Core_1_1Constants.html", null ],
+    [ "Nomad.Core.Constants.Audio", "classNomad_1_1Core_1_1Constants_1_1Audio.html", null ],
+    [ "Nomad.Core.Constants.Commands", "classNomad_1_1Core_1_1Constants_1_1Commands.html", null ],
+    [ "Nomad.Core.Constants.Commands.Console", "classNomad_1_1Core_1_1Constants_1_1Commands_1_1Console.html", null ],
+    [ "Nomad.Core.Constants.CVars", "classNomad_1_1Core_1_1Constants_1_1CVars.html", null ],
+    [ "Nomad.Core.Constants.CVars.Accessibility", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Accessibility.html", null ],
+    [ "Nomad.Core.Constants.CVars.Audio", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Audio.html", null ],
+    [ "Nomad.Core.Constants.CVars.Audio.FMOD", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Audio_1_1FMOD.html", null ],
+    [ "Nomad.Core.Constants.CVars.Console", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Console.html", null ],
+    [ "Nomad.Core.Constants.CVars.Display", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Display.html", null ],
+    [ "Nomad.Core.Constants.CVars.Graphics", "classNomad_1_1Core_1_1Constants_1_1CVars_1_1Graphics.html", null ],
+    [ "Nomad.Core.Constants.Events", "classNomad_1_1Core_1_1Constants_1_1Events.html", null ],
+    [ "Nomad.Core.Constants.Events.Console", "classNomad_1_1Core_1_1Constants_1_1Events_1_1Console.html", null ],
+    [ "Nomad.Core.Constants.Events.CVars", "classNomad_1_1Core_1_1Constants_1_1Events_1_1CVars.html", null ],
+    [ "Nomad.Core.Constants.Events.EngineUtils", "classNomad_1_1Core_1_1Constants_1_1Events_1_1EngineUtils.html", null ],
+    [ "Nomad.Core.Constants.Events.Rendering", "classNomad_1_1Core_1_1Constants_1_1Events_1_1Rendering.html", null ],
+    [ "Nomad.Core.Constants.Events.ResourceCache", "classNomad_1_1Core_1_1Constants_1_1Events_1_1ResourceCache.html", null ],
+    [ "Nomad.Core.Constants.Multiplayer", "classNomad_1_1Core_1_1Constants_1_1Multiplayer.html", null ],
+    [ "Nomad.Core.CVars.CVarTypeExtensions", "classNomad_1_1Core_1_1CVars_1_1CVarTypeExtensions.html", null ],
+    [ "Nomad.Core.CVars.CVarValueChangedEventArgs< T >", "structNomad_1_1Core_1_1CVars_1_1CVarValueChangedEventArgs.html", null ],
+    [ "Nomad.Core.ECS.IComponent", "interfaceNomad_1_1Core_1_1ECS_1_1IComponent.html", [
+      [ "Nomad.Audio.Interfaces.IListener", "interfaceNomad_1_1Audio_1_1Interfaces_1_1IListener.html", null ]
     ] ],
-    [ "Nomad.Core.ECS.IComponent", "interface_nomad_1_1_core_1_1_e_c_s_1_1_i_component.html", [
-      [ "Nomad.Audio.Interfaces.IListener", "interface_nomad_1_1_audio_1_1_interfaces_1_1_i_listener.html", null ]
+    [ "Nomad.Core.EngineUtils.IInputAdapter", "interfaceNomad_1_1Core_1_1EngineUtils_1_1IInputAdapter.html", null ],
+    [ "Nomad.Core.EngineUtils.WindowSizeChangedEventArgs", "structNomad_1_1Core_1_1EngineUtils_1_1WindowSizeChangedEventArgs.html", null ],
+    [ "Nomad.Core.Events.EmptyEventArgs", "structNomad_1_1Core_1_1Events_1_1EmptyEventArgs.html", null ],
+    [ "Nomad.Core.Events.GameEventArgs< TArgs >", "structNomad_1_1Core_1_1Events_1_1GameEventArgs.html", null ],
+    [ "Nomad.Core.FileSystem.IReadConfig", "interfaceNomad_1_1Core_1_1FileSystem_1_1IReadConfig.html", null ],
+    [ "Nomad.Core.FileSystem.IWriteConfig", "interfaceNomad_1_1Core_1_1FileSystem_1_1IWriteConfig.html", null ],
+    [ "Nomad.Core.Input.KeyboardEvent", "structNomad_1_1Core_1_1Input_1_1KeyboardEvent.html", null ],
+    [ "Nomad.Core.Input.MouseButtonEvent", "structNomad_1_1Core_1_1Input_1_1MouseButtonEvent.html", null ],
+    [ "Nomad.Core.Input.MouseMotionEvent", "structNomad_1_1Core_1_1Input_1_1MouseMotionEvent.html", null ],
+    [ "Nomad.Core.Memory.Buffers.BufferCopyExtensions", "classNomad_1_1Core_1_1Memory_1_1Buffers_1_1BufferCopyExtensions.html", null ],
+    [ "Nomad.Core.Memory.Buffers.SliceBufferHandle", "structNomad_1_1Core_1_1Memory_1_1Buffers_1_1SliceBufferHandle.html", null ],
+    [ "Nomad.Core.Memory.IAllocator", "interfaceNomad_1_1Core_1_1Memory_1_1IAllocator.html", null ],
+    [ "Nomad.Core.Memory.StringPool", "classNomad_1_1Core_1_1Memory_1_1StringPool.html", null ],
+    [ "Nomad.Core.OnlineServices.IStatsService", "interfaceNomad_1_1Core_1_1OnlineServices_1_1IStatsService.html", null ],
+    [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceRegistration", "interfaceNomad_1_1Core_1_1ServiceRegistry_1_1Interfaces_1_1IServiceRegistration.html", null ],
+    [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceRegistry", "interfaceNomad_1_1Core_1_1ServiceRegistry_1_1Interfaces_1_1IServiceRegistry.html", [
+      [ "Nomad.Core.ServiceRegistry.Services.ServiceCollection", "classNomad_1_1Core_1_1ServiceRegistry_1_1Services_1_1ServiceCollection.html", null ]
     ] ],
-    [ "Nomad.Core.EngineUtils.IInputAdapter", "interface_nomad_1_1_core_1_1_engine_utils_1_1_i_input_adapter.html", null ],
-    [ "Nomad.Core.EngineUtils.WindowSizeChangedEventArgs", "struct_nomad_1_1_core_1_1_engine_utils_1_1_window_size_changed_event_args.html", null ],
-    [ "Nomad.Core.Events.EmptyEventArgs", "struct_nomad_1_1_core_1_1_events_1_1_empty_event_args.html", null ],
-    [ "Nomad.Core.Events.GameEventArgs&lt; TArgs &gt;", "struct_nomad_1_1_core_1_1_events_1_1_game_event_args-1-g.html", null ],
-    [ "Nomad.Core.FileSystem.IReadConfig", "interface_nomad_1_1_core_1_1_file_system_1_1_i_read_config.html", null ],
-    [ "Nomad.Core.FileSystem.IWriteConfig", "interface_nomad_1_1_core_1_1_file_system_1_1_i_write_config.html", null ],
-    [ "Nomad.Core.Input.KeyboardEvent", "struct_nomad_1_1_core_1_1_input_1_1_keyboard_event.html", null ],
-    [ "Nomad.Core.Input.MouseButtonEvent", "struct_nomad_1_1_core_1_1_input_1_1_mouse_button_event.html", null ],
-    [ "Nomad.Core.Input.MouseMotionEvent", "struct_nomad_1_1_core_1_1_input_1_1_mouse_motion_event.html", null ],
-    [ "Nomad.Core.Memory.Buffers.BufferCopyExtensions", "class_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_buffer_copy_extensions.html", null ],
-    [ "Nomad.Core.Memory.Buffers.SliceBufferHandle", "struct_nomad_1_1_core_1_1_memory_1_1_buffers_1_1_slice_buffer_handle.html", null ],
-    [ "Nomad.Core.Memory.IAllocator", "interface_nomad_1_1_core_1_1_memory_1_1_i_allocator.html", null ],
-    [ "Nomad.Core.Memory.StringPool", "class_nomad_1_1_core_1_1_memory_1_1_string_pool.html", null ],
-    [ "Nomad.Core.OnlineServices.IStatsService", "interface_nomad_1_1_core_1_1_online_services_1_1_i_stats_service.html", null ],
-    [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceRegistration", "interface_nomad_1_1_core_1_1_service_registry_1_1_interfaces_1_1_i_service_registration.html", null ],
-    [ "Nomad.Core.ServiceRegistry.Interfaces.IServiceRegistry", "interface_nomad_1_1_core_1_1_service_registry_1_1_interfaces_1_1_i_service_registry.html", [
-      [ "Nomad.Core.ServiceRegistry.Services.ServiceCollection", "class_nomad_1_1_core_1_1_service_registry_1_1_services_1_1_service_collection.html", null ]
-    ] ],
-    [ "Nomad.Core.Util.Any", "struct_nomad_1_1_core_1_1_util_1_1_any.html", null ],
-    [ "Nomad.Core.Util.IError", "interface_nomad_1_1_core_1_1_util_1_1_i_error.html", null ],
-    [ "Nomad.Core.Util.StringExtensions", "class_nomad_1_1_core_1_1_util_1_1_string_extensions.html", null ],
-    [ "Nomad.Core.Util.Vector2Extensions", "class_nomad_1_1_core_1_1_util_1_1_vector2_extensions.html", null ],
-    [ "Nomad.CVars.Interfaces.ICVarFactory", "interface_nomad_1_1_c_vars_1_1_interfaces_1_1_i_c_var_factory.html", null ],
-    [ "Nomad.EngineUtils.Globals.EngineService", "class_nomad_1_1_engine_utils_1_1_globals_1_1_engine_service.html", null ],
-    [ "Nomad.Events.Global.GameEventRegistry", "class_nomad_1_1_events_1_1_global_1_1_game_event_registry.html", null ],
-    [ "Nomad.Events.Private.EventQueue", "class_nomad_1_1_events_1_1_private_1_1_event_queue.html", null ],
-    [ "Nomad.FileSystem.Global.FileSystem", "class_nomad_1_1_file_system_1_1_global_1_1_file_system.html", null ],
-    [ "Nomad.GodotServer.Rendering.AnimationFramesData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_animation_frames_data.html", null ],
-    [ "Nomad.GodotServer.Rendering.AnimationService.AnimationBatchData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_animation_service_1_1_animation_batch_data.html", null ],
-    [ "Nomad.GodotServer.Rendering.AnimationService.HotBatchData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_animation_service_1_1_hot_batch_data.html", null ],
-    [ "Nomad.GodotServer.Rendering.EntityService.ColdBatchData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_entity_service_1_1_cold_batch_data.html", null ],
-    [ "Nomad.GodotServer.Rendering.EntityService.HotBatchData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_entity_service_1_1_hot_batch_data.html", null ],
-    [ "Nomad.GodotServer.Rendering.GodotServerRenderingBootstrapper", "class_nomad_1_1_godot_server_1_1_rendering_1_1_godot_server_rendering_bootstrapper.html", null ],
-    [ "Nomad.GodotServer.Rendering.RenderAnimator.AnimationData", "struct_nomad_1_1_godot_server_1_1_rendering_1_1_render_animator_1_1_animation_data.html", null ],
-    [ "Nomad.Input.Events.BindPressedEventArgs", "struct_nomad_1_1_input_1_1_events_1_1_bind_pressed_event_args.html", null ],
-    [ "Nomad.Input.Events.BindReleasedEventArgs", "struct_nomad_1_1_input_1_1_events_1_1_bind_released_event_args.html", null ],
-    [ "Nomad.Input.Interfaces.IInputBinding", "interface_nomad_1_1_input_1_1_interfaces_1_1_i_input_binding.html", null ],
-    [ "Nomad.Input.Private.ValueObjects.Bind", "class_nomad_1_1_input_1_1_private_1_1_value_objects_1_1_bind.html", null ],
-    [ "Nomad.Input.ValueObjects.AxisProperties", "struct_nomad_1_1_input_1_1_value_objects_1_1_axis_properties.html", null ],
-    [ "Nomad.Input.ValueObjects.InputModifier", "struct_nomad_1_1_input_1_1_value_objects_1_1_input_modifier.html", null ],
-    [ "Nomad.OnlineServices.Steam.Private.ValueObjects.SteamAchievementInfo.AchievementProgress", "struct_nomad_1_1_online_services_1_1_steam_1_1_private_1_1_value_objects_1_1_steam_achievement_info_1_1_achievement_progress.html", null ],
-    [ "Nomad.ResourceCache.CachePolicy", "class_nomad_1_1_resource_cache_1_1_cache_policy.html", null ],
-    [ "Nomad.ResourceCache.CacheStatistics", "struct_nomad_1_1_resource_cache_1_1_cache_statistics.html", null ],
-    [ "Nomad.ResourceCache.Events.ResourceLoadedEventArgs&lt; TId &gt;", "struct_nomad_1_1_resource_cache_1_1_events_1_1_resource_loaded_event_args-1-g.html", null ],
-    [ "Nomad.ResourceCache.Events.ResourceLoadFailedEventArgs&lt; TId &gt;", "struct_nomad_1_1_resource_cache_1_1_events_1_1_resource_load_failed_event_args-1-g.html", null ],
-    [ "Nomad.ResourceCache.Events.ResourceLoadProgressEventArgs&lt; TId &gt;", "struct_nomad_1_1_resource_cache_1_1_events_1_1_resource_load_progress_event_args-1-g.html", null ],
-    [ "Nomad.ResourceCache.Events.ResourceUnloadedEventArgs&lt; TId &gt;", "struct_nomad_1_1_resource_cache_1_1_events_1_1_resource_unloaded_event_args-1-g.html", null ],
-    [ "Nomad.ResourceCache.Private.Events.EntryEvictedEventArgs&lt; TId &gt;", "struct_nomad_1_1_resource_cache_1_1_private_1_1_events_1_1_entry_evicted_event_args-1-g.html", null ],
-    [ "Nomad.Save.Data.EventNames", "class_nomad_1_1_save_1_1_data_1_1_event_names.html", null ],
-    [ "Nomad.Save.Events.LoadBeginEventArgs", "struct_nomad_1_1_save_1_1_events_1_1_load_begin_event_args.html", null ],
-    [ "Nomad.Save.Events.SaveBeginEventArgs", "struct_nomad_1_1_save_1_1_events_1_1_save_begin_event_args.html", null ],
-    [ "Nomad.Save.Private.ValueObjects.Checksum", "struct_nomad_1_1_save_1_1_private_1_1_value_objects_1_1_checksum.html", null ],
-    [ "Nomad.Save.ValueObjects.GameVersion", "struct_nomad_1_1_save_1_1_value_objects_1_1_game_version.html", null ],
-    [ "Nomad.Save.ValueObjects.SaveFileVersion", "struct_nomad_1_1_save_1_1_value_objects_1_1_save_file_version.html", null ],
-    [ "Nomad.Steam.ISteamService", "interface_nomad_1_1_steam_1_1_i_steam_service.html", null ],
-    [ "Nomad.Steam.VoiceChat.VoiceUserProcessor.VoiceUser", "struct_nomad_1_1_steam_1_1_voice_chat_1_1_voice_user_processor_1_1_voice_user.html", null ],
-    [ "System.Runtime.CompilerServices.IsExternalInit", "class_system_1_1_runtime_1_1_compiler_services_1_1_is_external_init.html", null ]
+    [ "Nomad.Core.Util.Any", "structNomad_1_1Core_1_1Util_1_1Any.html", null ],
+    [ "Nomad.Core.Util.IError", "interfaceNomad_1_1Core_1_1Util_1_1IError.html", null ],
+    [ "Nomad.Core.Util.StringExtensions", "classNomad_1_1Core_1_1Util_1_1StringExtensions.html", null ],
+    [ "Nomad.Core.Util.Vector2Extensions", "classNomad_1_1Core_1_1Util_1_1Vector2Extensions.html", null ],
+    [ "Nomad.CVars.Interfaces.ICVarFactory", "interfaceNomad_1_1CVars_1_1Interfaces_1_1ICVarFactory.html", null ],
+    [ "Nomad.EngineUtils.Globals.EngineService", "classNomad_1_1EngineUtils_1_1Globals_1_1EngineService.html", null ],
+    [ "Nomad.Events.Global.GameEventRegistry", "classNomad_1_1Events_1_1Global_1_1GameEventRegistry.html", null ],
+    [ "Nomad.Events.Private.EventQueue", "classNomad_1_1Events_1_1Private_1_1EventQueue.html", null ],
+    [ "Nomad.FileSystem.Global.FileSystem", "classNomad_1_1FileSystem_1_1Global_1_1FileSystem.html", null ],
+    [ "Nomad.GodotServer.Rendering.GodotServerRenderingBootstrapper", "classNomad_1_1GodotServer_1_1Rendering_1_1GodotServerRenderingBootstrapper.html", null ],
+    [ "Nomad.Input.Events.BindPressedEventArgs", "structNomad_1_1Input_1_1Events_1_1BindPressedEventArgs.html", null ],
+    [ "Nomad.Input.Events.BindReleasedEventArgs", "structNomad_1_1Input_1_1Events_1_1BindReleasedEventArgs.html", null ],
+    [ "Nomad.Input.Interfaces.IInputBinding", "interfaceNomad_1_1Input_1_1Interfaces_1_1IInputBinding.html", null ],
+    [ "Nomad.Input.Private.ValueObjects.Bind", "classNomad_1_1Input_1_1Private_1_1ValueObjects_1_1Bind.html", null ],
+    [ "Nomad.Input.ValueObjects.AxisProperties", "structNomad_1_1Input_1_1ValueObjects_1_1AxisProperties.html", null ],
+    [ "Nomad.Input.ValueObjects.InputModifier", "structNomad_1_1Input_1_1ValueObjects_1_1InputModifier.html", null ],
+    [ "Nomad.OnlineServices.Steam.Private.ValueObjects.SteamAchievementInfo.AchievementProgress", "structNomad_1_1OnlineServices_1_1Steam_1_1Private_1_1ValueObjects_1_1SteamAchievementInfo_1_1AchievementProgress.html", null ],
+    [ "Nomad.ResourceCache.CachePolicy", "classNomad_1_1ResourceCache_1_1CachePolicy.html", null ],
+    [ "Nomad.ResourceCache.CacheStatistics", "structNomad_1_1ResourceCache_1_1CacheStatistics.html", null ],
+    [ "Nomad.ResourceCache.Events.ResourceLoadedEventArgs< TId >", "structNomad_1_1ResourceCache_1_1Events_1_1ResourceLoadedEventArgs.html", null ],
+    [ "Nomad.ResourceCache.Events.ResourceLoadFailedEventArgs< TId >", "structNomad_1_1ResourceCache_1_1Events_1_1ResourceLoadFailedEventArgs.html", null ],
+    [ "Nomad.ResourceCache.Events.ResourceLoadProgressEventArgs< TId >", "structNomad_1_1ResourceCache_1_1Events_1_1ResourceLoadProgressEventArgs.html", null ],
+    [ "Nomad.ResourceCache.Events.ResourceUnloadedEventArgs< TId >", "structNomad_1_1ResourceCache_1_1Events_1_1ResourceUnloadedEventArgs.html", null ],
+    [ "Nomad.ResourceCache.Private.Events.EntryEvictedEventArgs< TId >", "structNomad_1_1ResourceCache_1_1Private_1_1Events_1_1EntryEvictedEventArgs.html", null ],
+    [ "Nomad.Save.Data.EventNames", "classNomad_1_1Save_1_1Data_1_1EventNames.html", null ],
+    [ "Nomad.Save.Events.LoadBeginEventArgs", "structNomad_1_1Save_1_1Events_1_1LoadBeginEventArgs.html", null ],
+    [ "Nomad.Save.Events.SaveBeginEventArgs", "structNomad_1_1Save_1_1Events_1_1SaveBeginEventArgs.html", null ],
+    [ "Nomad.Save.Private.ValueObjects.Checksum", "structNomad_1_1Save_1_1Private_1_1ValueObjects_1_1Checksum.html", null ],
+    [ "Nomad.Save.ValueObjects.GameVersion", "structNomad_1_1Save_1_1ValueObjects_1_1GameVersion.html", null ],
+    [ "Nomad.Save.ValueObjects.SaveFileVersion", "structNomad_1_1Save_1_1ValueObjects_1_1SaveFileVersion.html", null ],
+    [ "Nomad.Steam.ISteamService", "interfaceNomad_1_1Steam_1_1ISteamService.html", null ],
+    [ "Nomad.Steam.VoiceChat.VoiceUserProcessor.VoiceUser", "structNomad_1_1Steam_1_1VoiceChat_1_1VoiceUserProcessor_1_1VoiceUser.html", null ],
+    [ "System.Runtime.CompilerServices.IsExternalInit", "classSystem_1_1Runtime_1_1CompilerServices_1_1IsExternalInit.html", null ]
 ];

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['events_0',['Nomad.Events',['../group___nomad_events.html',1,'']]]
+  ['events_0',['Nomad.Events',['../group__NomadEvents.html',1,'']]]
 ];
